@@ -63,6 +63,30 @@
             panel4 = new Panel();
             label21 = new Label();
             label22 = new Label();
+            panel5 = new Panel();
+            label18 = new Label();
+            label19 = new Label();
+            panel6 = new Panel();
+            label20 = new Label();
+            label23 = new Label();
+            panel7 = new Panel();
+            label24 = new Label();
+            label25 = new Label();
+            panel8 = new Panel();
+            label26 = new Label();
+            label27 = new Label();
+            panel9 = new Panel();
+            label28 = new Label();
+            label29 = new Label();
+            panel10 = new Panel();
+            label30 = new Label();
+            label31 = new Label();
+            panel11 = new Panel();
+            label32 = new Label();
+            label33 = new Label();
+            panel12 = new Panel();
+            label34 = new Label();
+            label35 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -77,6 +101,14 @@
             panel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox10).BeginInit();
             panel4.SuspendLayout();
+            panel5.SuspendLayout();
+            panel6.SuspendLayout();
+            panel7.SuspendLayout();
+            panel8.SuspendLayout();
+            panel9.SuspendLayout();
+            panel10.SuspendLayout();
+            panel11.SuspendLayout();
+            panel12.SuspendLayout();
             SuspendLayout();
             // 
             // panel1
@@ -349,7 +381,7 @@
             // 
             // panel3
             // 
-            panel3.BackColor = Color.FromArgb(255, 128, 128);
+            panel3.BackColor = Color.Black;
             panel3.Controls.Add(label13);
             panel3.Controls.Add(label14);
             panel3.Controls.Add(label15);
@@ -365,7 +397,7 @@
             // 
             label13.AutoSize = true;
             label13.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label13.ForeColor = SystemColors.ActiveCaptionText;
+            label13.ForeColor = Color.White;
             label13.Location = new Point(118, 176);
             label13.Name = "label13";
             label13.Size = new Size(185, 22);
@@ -376,7 +408,7 @@
             // 
             label14.AutoSize = true;
             label14.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label14.ForeColor = SystemColors.ActiveCaptionText;
+            label14.ForeColor = Color.White;
             label14.Location = new Point(25, 137);
             label14.Name = "label14";
             label14.Size = new Size(74, 22);
@@ -387,7 +419,7 @@
             // 
             label15.AutoSize = true;
             label15.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label15.ForeColor = SystemColors.ActiveCaptionText;
+            label15.ForeColor = Color.White;
             label15.Location = new Point(8, 111);
             label15.Name = "label15";
             label15.Size = new Size(112, 22);
@@ -398,7 +430,7 @@
             // 
             label16.AutoSize = true;
             label16.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label16.ForeColor = SystemColors.ActiveCaptionText;
+            label16.ForeColor = Color.White;
             label16.Location = new Point(8, 60);
             label16.Name = "label16";
             label16.Size = new Size(137, 22);
@@ -409,7 +441,7 @@
             // 
             label17.AutoSize = true;
             label17.Font = new Font("DM Sans 14pt Medium", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label17.ForeColor = SystemColors.ActiveCaptionText;
+            label17.ForeColor = Color.White;
             label17.Location = new Point(8, 12);
             label17.Name = "label17";
             label17.Size = new Size(162, 30);
@@ -428,12 +460,12 @@
             // 
             // panel4
             // 
-            panel4.BackColor = Color.FromArgb(255, 128, 128);
+            panel4.BackColor = Color.PaleGreen;
             panel4.Controls.Add(label21);
             panel4.Controls.Add(label22);
-            panel4.Location = new Point(721, 104);
+            panel4.Location = new Point(703, 115);
             panel4.Name = "panel4";
-            panel4.Size = new Size(210, 102);
+            panel4.Size = new Size(210, 76);
             panel4.TabIndex = 23;
             // 
             // label21
@@ -441,7 +473,7 @@
             label21.AutoSize = true;
             label21.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label21.ForeColor = SystemColors.ActiveCaptionText;
-            label21.Location = new Point(37, 41);
+            label21.Location = new Point(34, 45);
             label21.Name = "label21";
             label21.Size = new Size(137, 22);
             label21.TabIndex = 19;
@@ -450,20 +482,283 @@
             // label22
             // 
             label22.AutoSize = true;
-            label22.Font = new Font("DM Sans 14pt Medium", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label22.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label22.ForeColor = SystemColors.ActiveCaptionText;
-            label22.Location = new Point(29, 12);
+            label22.Location = new Point(25, 16);
             label22.Name = "label22";
-            label22.Size = new Size(151, 30);
+            label22.Size = new Size(170, 25);
             label22.TabIndex = 18;
-            label22.Text = "Total Income";
+            label22.Text = "Maximum Income";
+            // 
+            // panel5
+            // 
+            panel5.BackColor = Color.SkyBlue;
+            panel5.Controls.Add(label18);
+            panel5.Controls.Add(label19);
+            panel5.Location = new Point(703, 226);
+            panel5.Name = "panel5";
+            panel5.Size = new Size(210, 76);
+            panel5.TabIndex = 24;
+            // 
+            // label18
+            // 
+            label18.AutoSize = true;
+            label18.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label18.ForeColor = SystemColors.ActiveCaptionText;
+            label18.Location = new Point(34, 45);
+            label18.Name = "label18";
+            label18.Size = new Size(137, 22);
+            label18.TabIndex = 19;
+            label18.Text = "Amount in Naira";
+            // 
+            // label19
+            // 
+            label19.AutoSize = true;
+            label19.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label19.ForeColor = SystemColors.ActiveCaptionText;
+            label19.Location = new Point(10, 14);
+            label19.Name = "label19";
+            label19.Size = new Size(190, 25);
+            label19.TabIndex = 18;
+            label19.Text = "Maximum Expenses";
+            // 
+            // panel6
+            // 
+            panel6.BackColor = Color.FromArgb(255, 128, 255);
+            panel6.Controls.Add(label20);
+            panel6.Controls.Add(label23);
+            panel6.Location = new Point(703, 494);
+            panel6.Name = "panel6";
+            panel6.Size = new Size(210, 76);
+            panel6.TabIndex = 26;
+            // 
+            // label20
+            // 
+            label20.AutoSize = true;
+            label20.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label20.ForeColor = SystemColors.ActiveCaptionText;
+            label20.Location = new Point(34, 45);
+            label20.Name = "label20";
+            label20.Size = new Size(137, 22);
+            label20.TabIndex = 19;
+            label20.Text = "Amount in Naira";
+            // 
+            // label23
+            // 
+            label23.AutoSize = true;
+            label23.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label23.ForeColor = SystemColors.ActiveCaptionText;
+            label23.Location = new Point(12, 14);
+            label23.Name = "label23";
+            label23.Size = new Size(185, 25);
+            label23.TabIndex = 18;
+            label23.Text = "Minimum Expenses";
+            // 
+            // panel7
+            // 
+            panel7.BackColor = Color.FromArgb(255, 255, 128);
+            panel7.Controls.Add(label24);
+            panel7.Controls.Add(label25);
+            panel7.Location = new Point(703, 383);
+            panel7.Name = "panel7";
+            panel7.Size = new Size(210, 76);
+            panel7.TabIndex = 25;
+            // 
+            // label24
+            // 
+            label24.AutoSize = true;
+            label24.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label24.ForeColor = SystemColors.ActiveCaptionText;
+            label24.Location = new Point(34, 45);
+            label24.Name = "label24";
+            label24.Size = new Size(137, 22);
+            label24.TabIndex = 19;
+            label24.Text = "Amount in Naira";
+            // 
+            // label25
+            // 
+            label25.AutoSize = true;
+            label25.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label25.ForeColor = SystemColors.ActiveCaptionText;
+            label25.Location = new Point(22, 16);
+            label25.Name = "label25";
+            label25.Size = new Size(165, 25);
+            label25.TabIndex = 18;
+            label25.Text = "Minimum Income";
+            // 
+            // panel8
+            // 
+            panel8.BackColor = Color.PaleGreen;
+            panel8.Controls.Add(label26);
+            panel8.Controls.Add(label27);
+            panel8.Location = new Point(1073, 115);
+            panel8.Name = "panel8";
+            panel8.Size = new Size(210, 76);
+            panel8.TabIndex = 24;
+            // 
+            // label26
+            // 
+            label26.AutoSize = true;
+            label26.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label26.ForeColor = SystemColors.ActiveCaptionText;
+            label26.Location = new Point(34, 45);
+            label26.Name = "label26";
+            label26.Size = new Size(137, 22);
+            label26.TabIndex = 19;
+            label26.Text = "Amount in Naira";
+            // 
+            // label27
+            // 
+            label27.AutoSize = true;
+            label27.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label27.ForeColor = SystemColors.ActiveCaptionText;
+            label27.Location = new Point(44, 16);
+            label27.Name = "label27";
+            label27.Size = new Size(122, 25);
+            label27.TabIndex = 18;
+            label27.Text = "Last Income";
+            // 
+            // panel9
+            // 
+            panel9.BackColor = Color.PaleGreen;
+            panel9.Controls.Add(label28);
+            panel9.Controls.Add(label29);
+            panel9.Location = new Point(1073, 226);
+            panel9.Name = "panel9";
+            panel9.Size = new Size(210, 76);
+            panel9.TabIndex = 25;
+            // 
+            // label28
+            // 
+            label28.AutoSize = true;
+            label28.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label28.ForeColor = SystemColors.ActiveCaptionText;
+            label28.Location = new Point(34, 45);
+            label28.Name = "label28";
+            label28.Size = new Size(137, 22);
+            label28.TabIndex = 19;
+            label28.Text = "Amount in Naira";
+            // 
+            // label29
+            // 
+            label29.AutoSize = true;
+            label29.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label29.ForeColor = SystemColors.ActiveCaptionText;
+            label29.Location = new Point(41, 16);
+            label29.Name = "label29";
+            label29.Size = new Size(122, 25);
+            label29.TabIndex = 18;
+            label29.Text = "Last Income";
+            // 
+            // panel10
+            // 
+            panel10.BackColor = Color.PaleGreen;
+            panel10.Controls.Add(label30);
+            panel10.Controls.Add(label31);
+            panel10.Location = new Point(1073, 494);
+            panel10.Name = "panel10";
+            panel10.Size = new Size(210, 76);
+            panel10.TabIndex = 27;
+            // 
+            // label30
+            // 
+            label30.AutoSize = true;
+            label30.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label30.ForeColor = SystemColors.ActiveCaptionText;
+            label30.Location = new Point(34, 45);
+            label30.Name = "label30";
+            label30.Size = new Size(137, 22);
+            label30.TabIndex = 19;
+            label30.Text = "Amount in Naira";
+            // 
+            // label31
+            // 
+            label31.AutoSize = true;
+            label31.Font = new Font("DM Sans 14pt Medium", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label31.ForeColor = SystemColors.ActiveCaptionText;
+            label31.Location = new Point(5, 13);
+            label31.Name = "label31";
+            label31.Size = new Size(200, 22);
+            label31.TabIndex = 18;
+            label31.Text = "Best Income Categories";
+            // 
+            // panel11
+            // 
+            panel11.BackColor = Color.PaleGreen;
+            panel11.Controls.Add(label32);
+            panel11.Controls.Add(label33);
+            panel11.Location = new Point(1073, 383);
+            panel11.Name = "panel11";
+            panel11.Size = new Size(210, 76);
+            panel11.TabIndex = 26;
+            // 
+            // label32
+            // 
+            label32.AutoSize = true;
+            label32.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label32.ForeColor = SystemColors.ActiveCaptionText;
+            label32.Location = new Point(34, 45);
+            label32.Name = "label32";
+            label32.Size = new Size(137, 22);
+            label32.TabIndex = 19;
+            label32.Text = "Amount in Naira";
+            // 
+            // label33
+            // 
+            label33.AutoSize = true;
+            label33.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label33.ForeColor = SystemColors.ActiveCaptionText;
+            label33.Location = new Point(44, 16);
+            label33.Name = "label33";
+            label33.Size = new Size(84, 25);
+            label33.TabIndex = 18;
+            label33.Text = "Balance";
+            // 
+            // panel12
+            // 
+            panel12.BackColor = Color.PaleGreen;
+            panel12.Controls.Add(label34);
+            panel12.Controls.Add(label35);
+            panel12.Location = new Point(279, 597);
+            panel12.Name = "panel12";
+            panel12.Size = new Size(210, 76);
+            panel12.TabIndex = 28;
+            // 
+            // label34
+            // 
+            label34.AutoSize = true;
+            label34.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label34.ForeColor = SystemColors.ActiveCaptionText;
+            label34.Location = new Point(34, 45);
+            label34.Name = "label34";
+            label34.Size = new Size(137, 22);
+            label34.TabIndex = 19;
+            label34.Text = "Amount in Naira";
+            // 
+            // label35
+            // 
+            label35.AutoSize = true;
+            label35.Font = new Font("DM Sans 14pt Medium", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label35.ForeColor = SystemColors.ActiveCaptionText;
+            label35.Location = new Point(6, 11);
+            label35.Name = "label35";
+            label35.Size = new Size(198, 20);
+            label35.TabIndex = 18;
+            label35.Text = "Best Expenses Categories";
             // 
             // Dashboard
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ControlLight;
             ClientSize = new Size(1481, 807);
+            Controls.Add(panel12);
+            Controls.Add(panel10);
+            Controls.Add(panel9);
+            Controls.Add(panel11);
+            Controls.Add(panel8);
+            Controls.Add(panel6);
+            Controls.Add(panel5);
+            Controls.Add(panel7);
             Controls.Add(panel4);
             Controls.Add(panel3);
             Controls.Add(pictureBox9);
@@ -492,6 +787,22 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox10).EndInit();
             panel4.ResumeLayout(false);
             panel4.PerformLayout();
+            panel5.ResumeLayout(false);
+            panel5.PerformLayout();
+            panel6.ResumeLayout(false);
+            panel6.PerformLayout();
+            panel7.ResumeLayout(false);
+            panel7.PerformLayout();
+            panel8.ResumeLayout(false);
+            panel8.PerformLayout();
+            panel9.ResumeLayout(false);
+            panel9.PerformLayout();
+            panel10.ResumeLayout(false);
+            panel10.PerformLayout();
+            panel11.ResumeLayout(false);
+            panel11.PerformLayout();
+            panel12.ResumeLayout(false);
+            panel12.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -532,5 +843,29 @@
         private Panel panel4;
         private Label label21;
         private Label label22;
+        private Panel panel5;
+        private Label label18;
+        private Label label19;
+        private Panel panel6;
+        private Label label20;
+        private Label label23;
+        private Panel panel7;
+        private Label label24;
+        private Label label25;
+        private Panel panel8;
+        private Label label26;
+        private Label label27;
+        private Panel panel9;
+        private Label label28;
+        private Label label29;
+        private Panel panel10;
+        private Label label30;
+        private Label label31;
+        private Panel panel11;
+        private Label label32;
+        private Label label33;
+        private Panel panel12;
+        private Label label34;
+        private Label label35;
     }
 }
