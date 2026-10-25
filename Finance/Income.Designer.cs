@@ -28,12 +28,320 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Income";
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Income));
+            panel1 = new Panel();
+            label6 = new Label();
+            pictureBox7 = new PictureBox();
+            label4 = new Label();
+            pictureBox5 = new PictureBox();
+            label5 = new Label();
+            pictureBox6 = new PictureBox();
+            label3 = new Label();
+            pictureBox4 = new PictureBox();
+            label2 = new Label();
+            pictureBox3 = new PictureBox();
+            label1 = new Label();
+            pictureBox2 = new PictureBox();
+            Company = new Label();
+            pictureBox1 = new PictureBox();
+            label7 = new Label();
+            pictureBox9 = new PictureBox();
+            label29 = new Label();
+            label28 = new Label();
+            panel9 = new Panel();
+            textBox1 = new TextBox();
+            panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
+            panel9.SuspendLayout();
+            SuspendLayout();
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.White;
+            panel1.Controls.Add(label6);
+            panel1.Controls.Add(pictureBox7);
+            panel1.Controls.Add(label4);
+            panel1.Controls.Add(pictureBox5);
+            panel1.Controls.Add(label5);
+            panel1.Controls.Add(pictureBox6);
+            panel1.Controls.Add(label3);
+            panel1.Controls.Add(pictureBox4);
+            panel1.Controls.Add(label2);
+            panel1.Controls.Add(pictureBox3);
+            panel1.Controls.Add(label1);
+            panel1.Controls.Add(pictureBox2);
+            panel1.Controls.Add(Company);
+            panel1.Controls.Add(pictureBox1);
+            panel1.Dock = DockStyle.Left;
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(235, 807);
+            panel1.TabIndex = 29;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = SystemColors.ControlDarkDark;
+            label6.Location = new Point(67, 725);
+            label6.Name = "label6";
+            label6.Size = new Size(90, 25);
+            label6.TabIndex = 15;
+            label6.Text = "Logout";
+            // 
+            // pictureBox7
+            // 
+            pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
+            pictureBox7.Location = new Point(12, 712);
+            pictureBox7.Name = "pictureBox7";
+            pictureBox7.Size = new Size(49, 52);
+            pictureBox7.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox7.TabIndex = 14;
+            pictureBox7.TabStop = false;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = SystemColors.ControlDarkDark;
+            label4.Location = new Point(67, 401);
+            label4.Name = "label4";
+            label4.Size = new Size(164, 25);
+            label4.TabIndex = 13;
+            label4.Text = "View Expense";
+            // 
+            // pictureBox5
+            // 
+            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Location = new Point(12, 388);
+            pictureBox5.Name = "pictureBox5";
+            pictureBox5.Size = new Size(49, 52);
+            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox5.TabIndex = 12;
+            pictureBox5.TabStop = false;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = SystemColors.ControlDarkDark;
+            label5.Location = new Point(67, 339);
+            label5.Name = "label5";
+            label5.Size = new Size(151, 25);
+            label5.TabIndex = 11;
+            label5.Text = "View Income";
+            // 
+            // pictureBox6
+            // 
+            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
+            pictureBox6.Location = new Point(12, 326);
+            pictureBox6.Name = "pictureBox6";
+            pictureBox6.Size = new Size(49, 52);
+            pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox6.TabIndex = 10;
+            pictureBox6.TabStop = false;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = SystemColors.ControlDarkDark;
+            label3.Location = new Point(67, 277);
+            label3.Name = "label3";
+            label3.Size = new Size(106, 25);
+            label3.TabIndex = 7;
+            label3.Text = "Expense";
+            // 
+            // pictureBox4
+            // 
+            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
+            pictureBox4.Location = new Point(12, 264);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(49, 52);
+            pictureBox4.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox4.TabIndex = 6;
+            pictureBox4.TabStop = false;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = SystemColors.ActiveCaptionText;
+            label2.Location = new Point(67, 215);
+            label2.Name = "label2";
+            label2.Size = new Size(93, 25);
+            label2.TabIndex = 5;
+            label2.Text = "Income";
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Location = new Point(12, 202);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(49, 52);
+            pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox3.TabIndex = 4;
+            pictureBox3.TabStop = false;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = SystemColors.ControlDarkDark;
+            label1.Location = new Point(67, 155);
+            label1.Name = "label1";
+            label1.Size = new Size(134, 25);
+            label1.TabIndex = 3;
+            label1.Text = "Dashboard";
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(12, 142);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(49, 52);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 2;
+            pictureBox2.TabStop = false;
+            // 
+            // Company
+            // 
+            Company.AutoSize = true;
+            Company.Font = new Font("Clash Display Semibold", 13.7999992F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Company.Location = new Point(67, 27);
+            Company.Name = "Company";
+            Company.Size = new Size(122, 26);
+            Company.TabIndex = 1;
+            Company.Text = "Company";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(12, 12);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(49, 52);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 1;
+            pictureBox1.TabStop = false;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Clash Display Semibold", 20F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label7.ForeColor = SystemColors.ActiveCaptionText;
+            label7.Location = new Point(305, 25);
+            label7.Name = "label7";
+            label7.Size = new Size(497, 39);
+            label7.TabIndex = 30;
+            label7.Text = "Personal Finance Dashboard";
+            // 
+            // pictureBox9
+            // 
+            pictureBox9.Image = (Image)resources.GetObject("pictureBox9.Image");
+            pictureBox9.Location = new Point(1416, 27);
+            pictureBox9.Name = "pictureBox9";
+            pictureBox9.Size = new Size(29, 37);
+            pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox9.TabIndex = 31;
+            pictureBox9.TabStop = false;
+            // 
+            // label29
+            // 
+            label29.AutoSize = true;
+            label29.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label29.ForeColor = SystemColors.ActiveCaptionText;
+            label29.Location = new Point(41, 16);
+            label29.Name = "label29";
+            label29.Size = new Size(127, 25);
+            label29.TabIndex = 18;
+            label29.Text = "Total Income";
+            // 
+            // label28
+            // 
+            label28.AutoSize = true;
+            label28.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label28.ForeColor = SystemColors.ActiveCaptionText;
+            label28.Location = new Point(34, 45);
+            label28.Name = "label28";
+            label28.Size = new Size(137, 22);
+            label28.TabIndex = 19;
+            label28.Text = "Amount in Naira";
+            // 
+            // panel9
+            // 
+            panel9.BackColor = Color.DarkGoldenrod;
+            panel9.Controls.Add(label28);
+            panel9.Controls.Add(label29);
+            panel9.Location = new Point(1235, 88);
+            panel9.Name = "panel9";
+            panel9.Size = new Size(210, 76);
+            panel9.TabIndex = 38;
+            // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(450, 122);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(172, 27);
+            textBox1.TabIndex = 39;
+            // 
+            // Income
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1481, 807);
+            Controls.Add(textBox1);
+            Controls.Add(panel9);
+            Controls.Add(panel1);
+            Controls.Add(label7);
+            Controls.Add(pictureBox9);
+            FormBorderStyle = FormBorderStyle.None;
+            Name = "Income";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Income";
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
+            panel9.ResumeLayout(false);
+            panel9.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+        private Panel panel1;
+        private Label label6;
+        private PictureBox pictureBox7;
+        private Label label4;
+        private PictureBox pictureBox5;
+        private Label label5;
+        private PictureBox pictureBox6;
+        private Label label3;
+        private PictureBox pictureBox4;
+        private Label label2;
+        private PictureBox pictureBox3;
+        private Label label1;
+        private PictureBox pictureBox2;
+        private Label Company;
+        private PictureBox pictureBox1;
+        private Label label7;
+        private PictureBox pictureBox9;
+        private Label label29;
+        private Label label28;
+        private Panel panel9;
+        private TextBox textBox1;
     }
 }
