@@ -50,6 +50,15 @@
             label28 = new Label();
             panel9 = new Panel();
             textBox1 = new TextBox();
+            label8 = new Label();
+            label9 = new Label();
+            textBox2 = new TextBox();
+            label10 = new Label();
+            textBox3 = new TextBox();
+            comboBox1 = new ComboBox();
+            label11 = new Label();
+            dateTimePicker1 = new DateTimePicker();
+            label12 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -286,16 +295,116 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(450, 122);
+            textBox1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textBox1.Location = new Point(495, 236);
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(172, 27);
+            textBox1.Size = new Size(247, 30);
             textBox1.TabIndex = 39;
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label8.ForeColor = SystemColors.ActiveCaptionText;
+            label8.Location = new Point(492, 202);
+            label8.Name = "label8";
+            label8.Size = new Size(135, 25);
+            label8.TabIndex = 20;
+            label8.Text = "Income Name";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.ForeColor = SystemColors.ActiveCaptionText;
+            label9.Location = new Point(492, 301);
+            label9.Name = "label9";
+            label9.Size = new Size(83, 25);
+            label9.TabIndex = 40;
+            label9.Text = "Amount";
+            // 
+            // textBox2
+            // 
+            textBox2.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textBox2.Location = new Point(495, 335);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(247, 30);
+            textBox2.TabIndex = 41;
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.ForeColor = SystemColors.ActiveCaptionText;
+            label10.Location = new Point(492, 398);
+            label10.Name = "label10";
+            label10.Size = new Size(83, 25);
+            label10.TabIndex = 42;
+            label10.Text = "Amount";
+            // 
+            // textBox3
+            // 
+            textBox3.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textBox3.Location = new Point(495, 432);
+            textBox3.Multiline = true;
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(247, 122);
+            textBox3.TabIndex = 43;
+            // 
+            // comboBox1
+            // 
+            comboBox1.Font = new Font("DM Sans 14pt", 10.1999989F);
+            comboBox1.FormattingEnabled = true;
+            comboBox1.Location = new Point(850, 236);
+            comboBox1.Name = "comboBox1";
+            comboBox1.Size = new Size(241, 30);
+            comboBox1.TabIndex = 44;
+            // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.ForeColor = SystemColors.ActiveCaptionText;
+            label11.Location = new Point(847, 202);
+            label11.Name = "label11";
+            label11.Size = new Size(111, 25);
+            label11.TabIndex = 45;
+            label11.Text = "Categories";
+            // 
+            // dateTimePicker1
+            // 
+            dateTimePicker1.Font = new Font("DM Sans 14pt", 10.1999989F);
+            dateTimePicker1.Format = DateTimePickerFormat.Short;
+            dateTimePicker1.Location = new Point(847, 335);
+            dateTimePicker1.Name = "dateTimePicker1";
+            dateTimePicker1.Size = new Size(241, 30);
+            dateTimePicker1.TabIndex = 46;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.ForeColor = SystemColors.ActiveCaptionText;
+            label12.Location = new Point(843, 307);
+            label12.Name = "label12";
+            label12.Size = new Size(55, 25);
+            label12.TabIndex = 47;
+            label12.Text = "Date";
             // 
             // Income
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1481, 807);
+            Controls.Add(label12);
+            Controls.Add(dateTimePicker1);
+            Controls.Add(label11);
+            Controls.Add(comboBox1);
+            Controls.Add(label10);
+            Controls.Add(textBox3);
+            Controls.Add(label9);
+            Controls.Add(textBox2);
+            Controls.Add(label8);
             Controls.Add(textBox1);
             Controls.Add(panel9);
             Controls.Add(panel1);
@@ -343,5 +452,14 @@
         private Label label28;
         private Panel panel9;
         private TextBox textBox1;
+        private Label label8;
+        private Label label9;
+        private TextBox textBox2;
+        private Label label10;
+        private TextBox textBox3;
+        private ComboBox comboBox1;
+        private Label label11;
+        private DateTimePicker dateTimePicker1;
+        private Label label12;
     }
 }
