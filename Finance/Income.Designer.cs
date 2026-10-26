@@ -59,6 +59,8 @@
             label11 = new Label();
             dateTimePicker1 = new DateTimePicker();
             label12 = new Label();
+            button1 = new Button();
+            label13 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -247,9 +249,9 @@
             label7.ForeColor = SystemColors.ActiveCaptionText;
             label7.Location = new Point(305, 25);
             label7.Name = "label7";
-            label7.Size = new Size(497, 39);
+            label7.Size = new Size(142, 39);
             label7.TabIndex = 30;
-            label7.Text = "Personal Finance Dashboard";
+            label7.Text = "Income";
             // 
             // pictureBox9
             // 
@@ -288,7 +290,7 @@
             panel9.BackColor = Color.DarkGoldenrod;
             panel9.Controls.Add(label28);
             panel9.Controls.Add(label29);
-            panel9.Location = new Point(1235, 88);
+            panel9.Location = new Point(305, 314);
             panel9.Name = "panel9";
             panel9.Size = new Size(210, 76);
             panel9.TabIndex = 38;
@@ -296,7 +298,7 @@
             // textBox1
             // 
             textBox1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(495, 236);
+            textBox1.Location = new Point(597, 249);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(247, 30);
             textBox1.TabIndex = 39;
@@ -306,7 +308,7 @@
             label8.AutoSize = true;
             label8.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label8.ForeColor = SystemColors.ActiveCaptionText;
-            label8.Location = new Point(492, 202);
+            label8.Location = new Point(594, 215);
             label8.Name = "label8";
             label8.Size = new Size(135, 25);
             label8.TabIndex = 20;
@@ -317,7 +319,7 @@
             label9.AutoSize = true;
             label9.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label9.ForeColor = SystemColors.ActiveCaptionText;
-            label9.Location = new Point(492, 301);
+            label9.Location = new Point(594, 314);
             label9.Name = "label9";
             label9.Size = new Size(83, 25);
             label9.TabIndex = 40;
@@ -326,7 +328,7 @@
             // textBox2
             // 
             textBox2.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox2.Location = new Point(495, 335);
+            textBox2.Location = new Point(597, 348);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(247, 30);
             textBox2.TabIndex = 41;
@@ -336,16 +338,16 @@
             label10.AutoSize = true;
             label10.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label10.ForeColor = SystemColors.ActiveCaptionText;
-            label10.Location = new Point(492, 398);
+            label10.Location = new Point(761, 415);
             label10.Name = "label10";
-            label10.Size = new Size(83, 25);
+            label10.Size = new Size(116, 25);
             label10.TabIndex = 42;
-            label10.Text = "Amount";
+            label10.Text = "Description";
             // 
             // textBox3
             // 
             textBox3.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox3.Location = new Point(495, 432);
+            textBox3.Location = new Point(764, 449);
             textBox3.Multiline = true;
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(247, 122);
@@ -355,7 +357,7 @@
             // 
             comboBox1.Font = new Font("DM Sans 14pt", 10.1999989F);
             comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(850, 236);
+            comboBox1.Location = new Point(952, 249);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(241, 30);
             comboBox1.TabIndex = 44;
@@ -365,7 +367,7 @@
             label11.AutoSize = true;
             label11.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label11.ForeColor = SystemColors.ActiveCaptionText;
-            label11.Location = new Point(847, 202);
+            label11.Location = new Point(949, 215);
             label11.Name = "label11";
             label11.Size = new Size(111, 25);
             label11.TabIndex = 45;
@@ -375,7 +377,7 @@
             // 
             dateTimePicker1.Font = new Font("DM Sans 14pt", 10.1999989F);
             dateTimePicker1.Format = DateTimePickerFormat.Short;
-            dateTimePicker1.Location = new Point(847, 335);
+            dateTimePicker1.Location = new Point(949, 348);
             dateTimePicker1.Name = "dateTimePicker1";
             dateTimePicker1.Size = new Size(241, 30);
             dateTimePicker1.TabIndex = 46;
@@ -385,17 +387,42 @@
             label12.AutoSize = true;
             label12.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label12.ForeColor = SystemColors.ActiveCaptionText;
-            label12.Location = new Point(843, 307);
+            label12.Location = new Point(945, 320);
             label12.Name = "label12";
             label12.Size = new Size(55, 25);
             label12.TabIndex = 47;
             label12.Text = "Date";
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.DarkGoldenrod;
+            button1.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button1.ForeColor = Color.Black;
+            button1.Location = new Point(764, 600);
+            button1.Name = "button1";
+            button1.Size = new Size(247, 44);
+            button1.TabIndex = 48;
+            button1.Text = "Save Income";
+            button1.UseVisualStyleBackColor = false;
+            // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Font = new Font("DM Sans 14pt Medium", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label13.ForeColor = SystemColors.ActiveCaptionText;
+            label13.Location = new Point(743, 109);
+            label13.Name = "label13";
+            label13.Size = new Size(298, 52);
+            label13.TabIndex = 49;
+            label13.Text = "Income Details";
             // 
             // Income
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1481, 807);
+            Controls.Add(label13);
+            Controls.Add(button1);
             Controls.Add(label12);
             Controls.Add(dateTimePicker1);
             Controls.Add(label11);
@@ -410,6 +437,7 @@
             Controls.Add(panel1);
             Controls.Add(label7);
             Controls.Add(pictureBox9);
+            ForeColor = Color.White;
             FormBorderStyle = FormBorderStyle.None;
             Name = "Income";
             StartPosition = FormStartPosition.CenterScreen;
@@ -461,5 +489,7 @@
         private Label label11;
         private DateTimePicker dateTimePicker1;
         private Label label12;
+        private Button button1;
+        private Label label13;
     }
 }
