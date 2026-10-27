@@ -46,6 +46,12 @@
             pictureBox1 = new PictureBox();
             pictureBox9 = new PictureBox();
             label7 = new Label();
+            label13 = new Label();
+            label11 = new Label();
+            comboBox1 = new ComboBox();
+            label8 = new Label();
+            textBox1 = new TextBox();
+            dataGridView1 = new DataGridView();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -55,6 +61,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -77,7 +84,7 @@
             panel1.Dock = DockStyle.Left;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(235, 760);
+            panel1.Size = new Size(235, 807);
             panel1.TabIndex = 63;
             // 
             // label6
@@ -247,11 +254,78 @@
             label7.TabIndex = 64;
             label7.Text = "View Income";
             // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Font = new Font("DM Sans 14pt Medium", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label13.ForeColor = SystemColors.ActiveCaptionText;
+            label13.Location = new Point(725, 128);
+            label13.Name = "label13";
+            label13.Size = new Size(258, 52);
+            label13.TabIndex = 70;
+            label13.Text = "Enter Details";
+            // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.ForeColor = SystemColors.ActiveCaptionText;
+            label11.Location = new Point(931, 206);
+            label11.Name = "label11";
+            label11.Size = new Size(111, 25);
+            label11.TabIndex = 69;
+            label11.Text = "Categories";
+            // 
+            // comboBox1
+            // 
+            comboBox1.Font = new Font("DM Sans 14pt", 10.1999989F);
+            comboBox1.FormattingEnabled = true;
+            comboBox1.Location = new Point(934, 240);
+            comboBox1.Name = "comboBox1";
+            comboBox1.Size = new Size(241, 30);
+            comboBox1.TabIndex = 68;
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Font = new Font("DM Sans 14pt Medium", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label8.ForeColor = SystemColors.ActiveCaptionText;
+            label8.Location = new Point(576, 206);
+            label8.Name = "label8";
+            label8.Size = new Size(145, 25);
+            label8.TabIndex = 66;
+            label8.Text = "Expense Name";
+            label8.Click += label8_Click;
+            // 
+            // textBox1
+            // 
+            textBox1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textBox1.Location = new Point(579, 240);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(247, 30);
+            textBox1.TabIndex = 67;
+            // 
+            // dataGridView1
+            // 
+            dataGridView1.BackgroundColor = Color.White;
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Location = new Point(241, 287);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersWidth = 51;
+            dataGridView1.Size = new Size(1199, 461);
+            dataGridView1.TabIndex = 71;
+            // 
             // ViewIncome
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1463, 760);
+            ClientSize = new Size(1481, 807);
+            Controls.Add(dataGridView1);
+            Controls.Add(label13);
+            Controls.Add(label11);
+            Controls.Add(comboBox1);
+            Controls.Add(label8);
+            Controls.Add(textBox1);
             Controls.Add(panel1);
             Controls.Add(pictureBox9);
             Controls.Add(label7);
@@ -269,6 +343,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -291,5 +366,11 @@
         private PictureBox pictureBox1;
         private PictureBox pictureBox9;
         private Label label7;
+        private Label label13;
+        private Label label11;
+        private ComboBox comboBox1;
+        private Label label8;
+        private TextBox textBox1;
+        private DataGridView dataGridView1;
     }
 }
