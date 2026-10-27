@@ -295,7 +295,6 @@
             label8.Size = new Size(145, 25);
             label8.TabIndex = 66;
             label8.Text = "Expense Name";
-            label8.Click += label8_Click;
             // 
             // textBox1
             // 
