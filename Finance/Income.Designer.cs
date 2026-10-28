@@ -226,6 +226,7 @@
             // 
             Company.AutoSize = true;
             Company.Font = new Font("Clash Display Semibold", 13.7999992F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Company.ForeColor = Color.Black;
             Company.Location = new Point(67, 27);
             Company.Name = "Company";
             Company.Size = new Size(122, 26);
