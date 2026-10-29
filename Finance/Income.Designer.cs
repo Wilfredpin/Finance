@@ -49,17 +49,17 @@
             label29 = new Label();
             label28 = new Label();
             panel9 = new Panel();
-            textBox1 = new TextBox();
+            IncomeNameTb = new TextBox();
             label8 = new Label();
             label9 = new Label();
-            textBox2 = new TextBox();
+            IncomeAmountTb = new TextBox();
             label10 = new Label();
-            textBox3 = new TextBox();
-            comboBox1 = new ComboBox();
+            IncomeDescriptionTb = new TextBox();
+            CategoriesCb = new ComboBox();
             label11 = new Label();
-            dateTimePicker1 = new DateTimePicker();
+            IncomeDate = new DateTimePicker();
             label12 = new Label();
-            button1 = new Button();
+            SaveIncomeBtn = new Button();
             label13 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
@@ -267,6 +267,7 @@
             pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox9.TabIndex = 31;
             pictureBox9.TabStop = false;
+            pictureBox9.Click += pictureBox9_Click;
             // 
             // label29
             // 
@@ -300,13 +301,13 @@
             panel9.Size = new Size(210, 76);
             panel9.TabIndex = 38;
             // 
-            // textBox1
+            // IncomeNameTb
             // 
-            textBox1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(597, 249);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(247, 30);
-            textBox1.TabIndex = 39;
+            IncomeNameTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            IncomeNameTb.Location = new Point(597, 249);
+            IncomeNameTb.Name = "IncomeNameTb";
+            IncomeNameTb.Size = new Size(247, 30);
+            IncomeNameTb.TabIndex = 39;
             // 
             // label8
             // 
@@ -330,13 +331,13 @@
             label9.TabIndex = 40;
             label9.Text = "Amount";
             // 
-            // textBox2
+            // IncomeAmountTb
             // 
-            textBox2.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox2.Location = new Point(597, 348);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(247, 30);
-            textBox2.TabIndex = 41;
+            IncomeAmountTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            IncomeAmountTb.Location = new Point(597, 348);
+            IncomeAmountTb.Name = "IncomeAmountTb";
+            IncomeAmountTb.Size = new Size(247, 30);
+            IncomeAmountTb.TabIndex = 41;
             // 
             // label10
             // 
@@ -349,23 +350,24 @@
             label10.TabIndex = 42;
             label10.Text = "Description";
             // 
-            // textBox3
+            // IncomeDescriptionTb
             // 
-            textBox3.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox3.Location = new Point(764, 449);
-            textBox3.Multiline = true;
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(247, 122);
-            textBox3.TabIndex = 43;
+            IncomeDescriptionTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            IncomeDescriptionTb.Location = new Point(764, 449);
+            IncomeDescriptionTb.Multiline = true;
+            IncomeDescriptionTb.Name = "IncomeDescriptionTb";
+            IncomeDescriptionTb.Size = new Size(247, 122);
+            IncomeDescriptionTb.TabIndex = 43;
             // 
-            // comboBox1
+            // CategoriesCb
             // 
-            comboBox1.Font = new Font("DM Sans 14pt", 10.1999989F);
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(952, 249);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(241, 30);
-            comboBox1.TabIndex = 44;
+            CategoriesCb.Font = new Font("DM Sans 14pt", 10.1999989F);
+            CategoriesCb.FormattingEnabled = true;
+            CategoriesCb.Items.AddRange(new object[] { "Salary", "Business", "Tips", "Other" });
+            CategoriesCb.Location = new Point(952, 249);
+            CategoriesCb.Name = "CategoriesCb";
+            CategoriesCb.Size = new Size(241, 30);
+            CategoriesCb.TabIndex = 44;
             // 
             // label11
             // 
@@ -378,14 +380,14 @@
             label11.TabIndex = 45;
             label11.Text = "Categories";
             // 
-            // dateTimePicker1
+            // IncomeDate
             // 
-            dateTimePicker1.Font = new Font("DM Sans 14pt", 10.1999989F);
-            dateTimePicker1.Format = DateTimePickerFormat.Short;
-            dateTimePicker1.Location = new Point(949, 348);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(241, 30);
-            dateTimePicker1.TabIndex = 46;
+            IncomeDate.Font = new Font("DM Sans 14pt", 10.1999989F);
+            IncomeDate.Format = DateTimePickerFormat.Short;
+            IncomeDate.Location = new Point(949, 348);
+            IncomeDate.Name = "IncomeDate";
+            IncomeDate.Size = new Size(241, 30);
+            IncomeDate.TabIndex = 46;
             // 
             // label12
             // 
@@ -398,17 +400,18 @@
             label12.TabIndex = 47;
             label12.Text = "Date";
             // 
-            // button1
+            // SaveIncomeBtn
             // 
-            button1.BackColor = Color.DarkGoldenrod;
-            button1.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.Black;
-            button1.Location = new Point(764, 600);
-            button1.Name = "button1";
-            button1.Size = new Size(247, 44);
-            button1.TabIndex = 48;
-            button1.Text = "Save Income";
-            button1.UseVisualStyleBackColor = false;
+            SaveIncomeBtn.BackColor = Color.DarkGoldenrod;
+            SaveIncomeBtn.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            SaveIncomeBtn.ForeColor = Color.Black;
+            SaveIncomeBtn.Location = new Point(764, 600);
+            SaveIncomeBtn.Name = "SaveIncomeBtn";
+            SaveIncomeBtn.Size = new Size(247, 44);
+            SaveIncomeBtn.TabIndex = 48;
+            SaveIncomeBtn.Text = "Save Income";
+            SaveIncomeBtn.UseVisualStyleBackColor = false;
+            SaveIncomeBtn.Click += SaveIncomeBtn_Click;
             // 
             // label13
             // 
@@ -427,17 +430,17 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1481, 807);
             Controls.Add(label13);
-            Controls.Add(button1);
+            Controls.Add(SaveIncomeBtn);
             Controls.Add(label12);
-            Controls.Add(dateTimePicker1);
+            Controls.Add(IncomeDate);
             Controls.Add(label11);
-            Controls.Add(comboBox1);
+            Controls.Add(CategoriesCb);
             Controls.Add(label10);
-            Controls.Add(textBox3);
+            Controls.Add(IncomeDescriptionTb);
             Controls.Add(label9);
-            Controls.Add(textBox2);
+            Controls.Add(IncomeAmountTb);
             Controls.Add(label8);
-            Controls.Add(textBox1);
+            Controls.Add(IncomeNameTb);
             Controls.Add(panel9);
             Controls.Add(panel1);
             Controls.Add(label7);
@@ -484,17 +487,17 @@
         private Label label29;
         private Label label28;
         private Panel panel9;
-        private TextBox textBox1;
+        private TextBox IncomeNameTb;
         private Label label8;
         private Label label9;
-        private TextBox textBox2;
+        private TextBox IncomeAmountTb;
         private Label label10;
-        private TextBox textBox3;
-        private ComboBox comboBox1;
+        private TextBox IncomeDescriptionTb;
+        private ComboBox CategoriesCb;
         private Label label11;
-        private DateTimePicker dateTimePicker1;
+        private DateTimePicker IncomeDate;
         private Label label12;
-        private Button button1;
+        private Button SaveIncomeBtn;
         private Label label13;
     }
 }
