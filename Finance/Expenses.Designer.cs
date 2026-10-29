@@ -32,15 +32,15 @@
             panel1 = new Panel();
             label6 = new Label();
             pictureBox7 = new PictureBox();
-            label4 = new Label();
+            ViewExpLbl = new Label();
             pictureBox5 = new PictureBox();
-            label5 = new Label();
+            ViewIncLbl = new Label();
             pictureBox6 = new PictureBox();
             label3 = new Label();
             pictureBox4 = new PictureBox();
-            label2 = new Label();
+            IncLbl = new Label();
             pictureBox3 = new PictureBox();
-            label1 = new Label();
+            DashLbl = new Label();
             pictureBox2 = new PictureBox();
             Company = new Label();
             pictureBox1 = new PictureBox();
@@ -78,22 +78,22 @@
             panel1.BackColor = Color.White;
             panel1.Controls.Add(label6);
             panel1.Controls.Add(pictureBox7);
-            panel1.Controls.Add(label4);
+            panel1.Controls.Add(ViewExpLbl);
             panel1.Controls.Add(pictureBox5);
-            panel1.Controls.Add(label5);
+            panel1.Controls.Add(ViewIncLbl);
             panel1.Controls.Add(pictureBox6);
             panel1.Controls.Add(label3);
             panel1.Controls.Add(pictureBox4);
-            panel1.Controls.Add(label2);
+            panel1.Controls.Add(IncLbl);
             panel1.Controls.Add(pictureBox3);
-            panel1.Controls.Add(label1);
+            panel1.Controls.Add(DashLbl);
             panel1.Controls.Add(pictureBox2);
             panel1.Controls.Add(Company);
             panel1.Controls.Add(pictureBox1);
             panel1.Dock = DockStyle.Left;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(235, 760);
+            panel1.Size = new Size(235, 807);
             panel1.TabIndex = 29;
             // 
             // label6
@@ -117,16 +117,17 @@
             pictureBox7.TabIndex = 14;
             pictureBox7.TabStop = false;
             // 
-            // label4
+            // ViewExpLbl
             // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.ForeColor = SystemColors.ControlDarkDark;
-            label4.Location = new Point(67, 401);
-            label4.Name = "label4";
-            label4.Size = new Size(164, 25);
-            label4.TabIndex = 13;
-            label4.Text = "View Expense";
+            ViewExpLbl.AutoSize = true;
+            ViewExpLbl.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            ViewExpLbl.ForeColor = SystemColors.ControlDarkDark;
+            ViewExpLbl.Location = new Point(67, 401);
+            ViewExpLbl.Name = "ViewExpLbl";
+            ViewExpLbl.Size = new Size(164, 25);
+            ViewExpLbl.TabIndex = 13;
+            ViewExpLbl.Text = "View Expense";
+            ViewExpLbl.Click += ViewExpLbl_Click;
             // 
             // pictureBox5
             // 
@@ -138,16 +139,17 @@
             pictureBox5.TabIndex = 12;
             pictureBox5.TabStop = false;
             // 
-            // label5
+            // ViewIncLbl
             // 
-            label5.AutoSize = true;
-            label5.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.ForeColor = SystemColors.ControlDarkDark;
-            label5.Location = new Point(67, 339);
-            label5.Name = "label5";
-            label5.Size = new Size(151, 25);
-            label5.TabIndex = 11;
-            label5.Text = "View Income";
+            ViewIncLbl.AutoSize = true;
+            ViewIncLbl.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            ViewIncLbl.ForeColor = SystemColors.ControlDarkDark;
+            ViewIncLbl.Location = new Point(67, 339);
+            ViewIncLbl.Name = "ViewIncLbl";
+            ViewIncLbl.Size = new Size(151, 25);
+            ViewIncLbl.TabIndex = 11;
+            ViewIncLbl.Text = "View Income";
+            ViewIncLbl.Click += ViewIncLbl_Click;
             // 
             // pictureBox6
             // 
@@ -180,16 +182,17 @@
             pictureBox4.TabIndex = 6;
             pictureBox4.TabStop = false;
             // 
-            // label2
+            // IncLbl
             // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.ForeColor = SystemColors.ControlDarkDark;
-            label2.Location = new Point(67, 215);
-            label2.Name = "label2";
-            label2.Size = new Size(93, 25);
-            label2.TabIndex = 5;
-            label2.Text = "Income";
+            IncLbl.AutoSize = true;
+            IncLbl.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            IncLbl.ForeColor = SystemColors.ControlDarkDark;
+            IncLbl.Location = new Point(67, 215);
+            IncLbl.Name = "IncLbl";
+            IncLbl.Size = new Size(93, 25);
+            IncLbl.TabIndex = 5;
+            IncLbl.Text = "Income";
+            IncLbl.Click += IncLbl_Click;
             // 
             // pictureBox3
             // 
@@ -201,16 +204,17 @@
             pictureBox3.TabIndex = 4;
             pictureBox3.TabStop = false;
             // 
-            // label1
+            // DashLbl
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = SystemColors.ControlDarkDark;
-            label1.Location = new Point(67, 155);
-            label1.Name = "label1";
-            label1.Size = new Size(134, 25);
-            label1.TabIndex = 3;
-            label1.Text = "Dashboard";
+            DashLbl.AutoSize = true;
+            DashLbl.Font = new Font("Clash Display Semibold", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            DashLbl.ForeColor = SystemColors.ControlDarkDark;
+            DashLbl.Location = new Point(67, 155);
+            DashLbl.Name = "DashLbl";
+            DashLbl.Size = new Size(134, 25);
+            DashLbl.TabIndex = 3;
+            DashLbl.Text = "Dashboard";
+            DashLbl.Click += DashLbl_Click;
             // 
             // pictureBox2
             // 
@@ -420,7 +424,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1463, 760);
+            ClientSize = new Size(1481, 807);
             Controls.Add(label13);
             Controls.Add(button1);
             Controls.Add(label12);
@@ -462,15 +466,15 @@
         private Panel panel1;
         private Label label6;
         private PictureBox pictureBox7;
-        private Label label4;
+        private Label ViewExpLbl;
         private PictureBox pictureBox5;
-        private Label label5;
+        private Label ViewIncLbl;
         private PictureBox pictureBox6;
         private Label label3;
         private PictureBox pictureBox4;
-        private Label label2;
+        private Label IncLbl;
         private PictureBox pictureBox3;
-        private Label label1;
+        private Label DashLbl;
         private PictureBox pictureBox2;
         private Label Company;
         private PictureBox pictureBox1;

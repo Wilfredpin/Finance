@@ -24,30 +24,39 @@ namespace Finance
 
         SqlConnection Con = new SqlConnection(
                @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True");
-
+        public static string User;
         private void LoginBtn_Click(object sender, EventArgs e)
         {
-            Con.Open();
-
-            SqlDataAdapter sda = new SqlDataAdapter(
-                "SELECT COUNT(*) FROM UserTbl WHERE UName = '" + UnameTb.Text +
-                "' AND UPass = '" + PasswordTb.Text + "'", Con);
-            DataTable dt = new DataTable();
-            sda.Fill(dt);
-            if (dt.Rows[0][0].ToString() == "1")
+            if(UnameTb.Text == "" || PasswordTb.Text == "")
             {
-                Dashboard Obj = new Dashboard();
-                Obj.Show();
-                this.Hide();
-                Con.Close();
+                MessageBox.Show("Enter Both User Name and Password");
             }
             else
             {
-                MessageBox.Show("Wrong UserName or Password!!!");
-                UnameTb.Text = "";
-                PasswordTb.Text = "";
+                Con.Open();
+
+                SqlDataAdapter sda = new SqlDataAdapter(
+                    "SELECT COUNT(*) FROM UserTbl WHERE UName = '" + UnameTb.Text +
+                    "' AND UPass = '" + PasswordTb.Text + "'", Con);
+                DataTable dt = new DataTable();
+                sda.Fill(dt);
+                if (dt.Rows[0][0].ToString() == "1")
+                {
+                    User = UnameTb.Text;
+                    Dashboard Obj = new Dashboard();
+                    Obj.Show();
+                    this.Hide();
+                    Con.Close();
+                }
+                else
+                {
+                    MessageBox.Show("Wrong UserName or Password!!!");
+                    UnameTb.Text = "";
+                    PasswordTb.Text = "";
+                }
+                Con.Close();
             }
-            Con.Close();
+
         }
     }
 }
