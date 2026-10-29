@@ -36,6 +36,7 @@
             textBox2 = new TextBox();
             button1 = new Button();
             pictureBox9 = new PictureBox();
+            Register_btn = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
             SuspendLayout();
             // 
@@ -93,7 +94,7 @@
             button1.BackColor = Color.DarkGoldenrod;
             button1.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.Black;
-            button1.Location = new Point(142, 571);
+            button1.Location = new Point(142, 551);
             button1.Name = "button1";
             button1.Size = new Size(247, 44);
             button1.TabIndex = 85;
@@ -110,11 +111,24 @@
             pictureBox9.TabIndex = 86;
             pictureBox9.TabStop = false;
             // 
+            // Register_btn
+            // 
+            Register_btn.AutoSize = true;
+            Register_btn.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Underline, GraphicsUnit.Point, 0);
+            Register_btn.ForeColor = SystemColors.ActiveCaptionText;
+            Register_btn.Location = new Point(235, 604);
+            Register_btn.Name = "Register_btn";
+            Register_btn.Size = new Size(68, 20);
+            Register_btn.TabIndex = 87;
+            Register_btn.Text = "Register";
+            Register_btn.Click += Register_btn_Click;
+            // 
             // Login
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(579, 779);
+            Controls.Add(Register_btn);
             Controls.Add(pictureBox9);
             Controls.Add(button1);
             Controls.Add(label1);
@@ -140,5 +154,6 @@
         private TextBox textBox2;
         private Button button1;
         private PictureBox pictureBox9;
+        private Label Register_btn;
     }
 }

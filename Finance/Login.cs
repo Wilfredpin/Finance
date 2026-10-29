@@ -14,5 +14,11 @@ namespace Finance
         {
             InitializeComponent();
         }
+
+        private void Register_btn_Click(object sender, EventArgs e)
+        {
+            Users Obj = new Users();
+            Obj.Show(); // This means to take you to the User Page to allow the registrstion to happen
+        }
     }
 }

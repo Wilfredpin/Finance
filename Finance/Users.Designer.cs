@@ -165,9 +165,9 @@
             label4.ForeColor = SystemColors.ActiveCaptionText;
             label4.Location = new Point(135, 164);
             label4.Name = "label4";
-            label4.Size = new Size(67, 25);
+            label4.Size = new Size(118, 25);
             label4.TabIndex = 99;
-            label4.Text = "Phone";
+            label4.Text = "Date of Birh";
             // 
             // DOB
             // 
