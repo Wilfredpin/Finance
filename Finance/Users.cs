@@ -21,7 +21,11 @@ namespace Finance
             this.Close();
         }
 
-        SqlConnection Con = new SqlConnection(@"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=***********;Encrypt=True;Trust Server Certificate=True");
+        //TODO:
+        //Review the code and understand why some things are working, what each syntax means and understanding the SQL languages used
+
+        SqlConnection Con = new SqlConnection(
+                @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True");
         private void Clear()
         {
             UnameTb.Text = "";

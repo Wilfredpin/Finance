@@ -31,10 +31,10 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Login));
             label7 = new Label();
             label8 = new Label();
-            textBox1 = new TextBox();
+            UnameTb = new TextBox();
             label1 = new Label();
-            textBox2 = new TextBox();
-            button1 = new Button();
+            PasswordTb = new TextBox();
+            LoginBtn = new Button();
             pictureBox9 = new PictureBox();
             Register_btn = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
@@ -62,13 +62,13 @@
             label8.TabIndex = 81;
             label8.Text = "User Name";
             // 
-            // textBox1
+            // UnameTb
             // 
-            textBox1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(145, 299);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(247, 30);
-            textBox1.TabIndex = 82;
+            UnameTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            UnameTb.Location = new Point(145, 299);
+            UnameTb.Name = "UnameTb";
+            UnameTb.Size = new Size(247, 30);
+            UnameTb.TabIndex = 82;
             // 
             // label1
             // 
@@ -81,25 +81,26 @@
             label1.TabIndex = 83;
             label1.Text = "Password";
             // 
-            // textBox2
+            // PasswordTb
             // 
-            textBox2.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox2.Location = new Point(145, 397);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(247, 30);
-            textBox2.TabIndex = 84;
+            PasswordTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            PasswordTb.Location = new Point(145, 397);
+            PasswordTb.Name = "PasswordTb";
+            PasswordTb.Size = new Size(247, 30);
+            PasswordTb.TabIndex = 84;
             // 
-            // button1
+            // LoginBtn
             // 
-            button1.BackColor = Color.DarkGoldenrod;
-            button1.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.Black;
-            button1.Location = new Point(142, 551);
-            button1.Name = "button1";
-            button1.Size = new Size(247, 44);
-            button1.TabIndex = 85;
-            button1.Text = "Login";
-            button1.UseVisualStyleBackColor = false;
+            LoginBtn.BackColor = Color.DarkGoldenrod;
+            LoginBtn.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            LoginBtn.ForeColor = Color.Black;
+            LoginBtn.Location = new Point(142, 551);
+            LoginBtn.Name = "LoginBtn";
+            LoginBtn.Size = new Size(247, 44);
+            LoginBtn.TabIndex = 85;
+            LoginBtn.Text = "Login";
+            LoginBtn.UseVisualStyleBackColor = false;
+            LoginBtn.Click += LoginBtn_Click;
             // 
             // pictureBox9
             // 
@@ -130,11 +131,11 @@
             ClientSize = new Size(579, 779);
             Controls.Add(Register_btn);
             Controls.Add(pictureBox9);
-            Controls.Add(button1);
+            Controls.Add(LoginBtn);
             Controls.Add(label1);
-            Controls.Add(textBox2);
+            Controls.Add(PasswordTb);
             Controls.Add(label8);
-            Controls.Add(textBox1);
+            Controls.Add(UnameTb);
             Controls.Add(label7);
             FormBorderStyle = FormBorderStyle.None;
             Name = "Login";
@@ -149,10 +150,10 @@
 
         private Label label7;
         private Label label8;
-        private TextBox textBox1;
+        private TextBox UnameTb;
         private Label label1;
-        private TextBox textBox2;
-        private Button button1;
+        private TextBox PasswordTb;
+        private Button LoginBtn;
         private PictureBox pictureBox9;
         private Label Register_btn;
     }
