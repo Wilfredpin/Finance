@@ -70,7 +70,7 @@ namespace Finance
                 try
                 {
                     Con.Open();
-                    SqlCommand cmd = new SqlCommand("insert into ExpensesTbl(IncName,IncAmt,incCat,IncDate,IncDesc,IncUser)values(@EN,@EA,@EC,@ED,@EDe,@EU)", Con);
+                    SqlCommand cmd = new SqlCommand("insert into ExpensesTbl(ExpName,ExpAmount,ExpCat,ExpDate,ExpDesc,ExpUser)values(@EN,@EA,@EC,@ED,@EDe,@EU)", Con);
                     cmd.Parameters.AddWithValue("@EN", ExpenseNameTb.Text);
                     cmd.Parameters.AddWithValue("@EA", ExpenseAmountTb.Text);
                     cmd.Parameters.AddWithValue("@EC", CategoriesCb.SelectedItem.ToString());

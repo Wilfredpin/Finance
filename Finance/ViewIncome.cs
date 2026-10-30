@@ -64,5 +64,10 @@ namespace Finance
         {
             Application.Exit();
         }
+
+        private void IncomeDVG_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

@@ -318,6 +318,7 @@
             IncomeDVG.RowHeadersWidth = 51;
             IncomeDVG.Size = new Size(1199, 461);
             IncomeDVG.TabIndex = 71;
+            IncomeDVG.CellContentClick += IncomeDVG_CellContentClick;
             // 
             // ViewIncome
             // 

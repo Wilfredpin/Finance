@@ -46,7 +46,7 @@
             pictureBox1 = new PictureBox();
             panel1 = new Panel();
             pictureBox9 = new PictureBox();
-            dataGridView1 = new DataGridView();
+            ExpensesDVG = new DataGridView();
             label13 = new Label();
             label11 = new Label();
             comboBox1 = new ComboBox();
@@ -61,7 +61,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)ExpensesDVG).BeginInit();
             SuspendLayout();
             // 
             // label7
@@ -257,16 +257,17 @@
             pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox9.TabIndex = 68;
             pictureBox9.TabStop = false;
+            pictureBox9.Click += pictureBox9_Click;
             // 
-            // dataGridView1
+            // ExpensesDVG
             // 
-            dataGridView1.BackgroundColor = Color.White;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(252, 286);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(1199, 488);
-            dataGridView1.TabIndex = 77;
+            ExpensesDVG.BackgroundColor = Color.White;
+            ExpensesDVG.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            ExpensesDVG.Location = new Point(252, 286);
+            ExpensesDVG.Name = "ExpensesDVG";
+            ExpensesDVG.RowHeadersWidth = 51;
+            ExpensesDVG.Size = new Size(1199, 488);
+            ExpensesDVG.TabIndex = 77;
             // 
             // label13
             // 
@@ -323,7 +324,7 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1481, 807);
-            Controls.Add(dataGridView1);
+            Controls.Add(ExpensesDVG);
             Controls.Add(label13);
             Controls.Add(label11);
             Controls.Add(comboBox1);
@@ -346,7 +347,7 @@
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)ExpensesDVG).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -370,7 +371,7 @@
         private PictureBox pictureBox1;
         private Panel panel1;
         private PictureBox pictureBox9;
-        private DataGridView dataGridView1;
+        private DataGridView ExpensesDVG;
         private Label label13;
         private Label label11;
         private ComboBox comboBox1;
