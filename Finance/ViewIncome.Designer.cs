@@ -50,8 +50,8 @@
             label11 = new Label();
             comboBox1 = new ComboBox();
             label8 = new Label();
-            IncomeDVG = new TextBox();
-            dataGridView1 = new DataGridView();
+            IncomeTb = new TextBox();
+            IncomeDVG = new DataGridView();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -61,7 +61,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)IncomeDVG).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -297,39 +297,39 @@
             label8.ForeColor = SystemColors.ActiveCaptionText;
             label8.Location = new Point(576, 206);
             label8.Name = "label8";
-            label8.Size = new Size(145, 25);
+            label8.Size = new Size(135, 25);
             label8.TabIndex = 66;
-            label8.Text = "Expense Name";
+            label8.Text = "Income Name";
+            // 
+            // IncomeTb
+            // 
+            IncomeTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            IncomeTb.Location = new Point(579, 240);
+            IncomeTb.Name = "IncomeTb";
+            IncomeTb.Size = new Size(247, 30);
+            IncomeTb.TabIndex = 67;
             // 
             // IncomeDVG
             // 
-            IncomeDVG.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            IncomeDVG.Location = new Point(579, 240);
+            IncomeDVG.BackgroundColor = Color.White;
+            IncomeDVG.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            IncomeDVG.Location = new Point(241, 287);
             IncomeDVG.Name = "IncomeDVG";
-            IncomeDVG.Size = new Size(247, 30);
-            IncomeDVG.TabIndex = 67;
-            // 
-            // dataGridView1
-            // 
-            dataGridView1.BackgroundColor = Color.White;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(241, 287);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(1199, 461);
-            dataGridView1.TabIndex = 71;
+            IncomeDVG.RowHeadersWidth = 51;
+            IncomeDVG.Size = new Size(1199, 461);
+            IncomeDVG.TabIndex = 71;
             // 
             // ViewIncome
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1481, 807);
-            Controls.Add(dataGridView1);
+            Controls.Add(IncomeDVG);
             Controls.Add(label13);
             Controls.Add(label11);
             Controls.Add(comboBox1);
             Controls.Add(label8);
-            Controls.Add(IncomeDVG);
+            Controls.Add(IncomeTb);
             Controls.Add(panel1);
             Controls.Add(pictureBox9);
             Controls.Add(label7);
@@ -347,7 +347,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)IncomeDVG).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -374,7 +374,7 @@
         private Label label11;
         private ComboBox comboBox1;
         private Label label8;
-        private TextBox IncomeDVG;
-        private DataGridView dataGridView1;
+        private TextBox IncomeTb;
+        private DataGridView IncomeDVG;
     }
 }

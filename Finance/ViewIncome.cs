@@ -14,6 +14,7 @@ namespace Finance
         public ViewIncome()
         {
             InitializeComponent();
+            DisplayIncome();
         }
 
         private void DashLbl_Click(object sender, EventArgs e)
@@ -56,12 +57,6 @@ namespace Finance
             var ds = new DataSet();
             sda.Fill(ds);
             IncomeDVG.DataSource = ds.Tables[0];
-
-            //TODO:
-            //Need to fix this error here
-            //I do not know what is going here with this segment of code 
-            //What I think the error is, is that a NuGet Package is not installed
-            //But i will wait for the AI to assist me in this
             Con.Close();
         }
 

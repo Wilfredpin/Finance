@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.Data.SqlClient;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -41,6 +42,59 @@ namespace Finance
             ViewExpense Obj = new ViewExpense();
             Obj.Show();
             this.Hide();
+        }
+
+        private void pictureBox9_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        SqlConnection Con = new SqlConnection(
+                @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True");
+        private void Clear()
+        {
+            ExpenseNameTb.Text = "";
+            ExpenseAmountTb.Text = "";
+            ExpenseDescriptionTb.Text = "";
+            CategoriesCb.SelectedIndex = 0;
+        }
+
+        private void ExpenseSaveBtn_Click(object sender, EventArgs e)
+        {
+            if (ExpenseNameTb.Text == "" || ExpenseAmountTb.Text == "" || ExpenseDescriptionTb.Text == "" || CategoriesCb.SelectedIndex == -1)
+            {
+                MessageBox.Show("Missing Information");
+            }
+            else
+            {
+                try
+                {
+                    Con.Open();
+                    SqlCommand cmd = new SqlCommand("insert into ExpensesTbl(IncName,IncAmt,incCat,IncDate,IncDesc,IncUser)values(@EN,@EA,@EC,@ED,@EDe,@EU)", Con);
+                    cmd.Parameters.AddWithValue("@EN", ExpenseNameTb.Text);
+                    cmd.Parameters.AddWithValue("@EA", ExpenseAmountTb.Text);
+                    cmd.Parameters.AddWithValue("@EC", CategoriesCb.SelectedItem.ToString());
+                    cmd.Parameters.AddWithValue("@ED", ExpenseDate.Value.Date);
+                    cmd.Parameters.AddWithValue("@EDe", ExpenseDescriptionTb.Text);
+                    cmd.Parameters.AddWithValue("@EU", Login.User);
+
+                    cmd.ExecuteNonQuery();
+                    MessageBox.Show("Expense Added!!!");
+                    Con.Close();
+                    Clear();
+                }
+                catch (Exception Ex)
+                {
+                    MessageBox.Show(Ex.Message);
+                }
+                finally
+                {
+                    if (Con.State == System.Data.ConnectionState.Open)
+                    {
+                        Con.Close();
+                    }
+                }
+            }
         }
     }
 }

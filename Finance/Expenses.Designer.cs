@@ -47,17 +47,17 @@
             label7 = new Label();
             pictureBox9 = new PictureBox();
             label13 = new Label();
-            button1 = new Button();
+            ExpenseSaveBtn = new Button();
             label12 = new Label();
-            dateTimePicker1 = new DateTimePicker();
+            ExpenseDate = new DateTimePicker();
             label11 = new Label();
-            comboBox1 = new ComboBox();
+            CategoriesCb = new ComboBox();
             label10 = new Label();
-            textBox3 = new TextBox();
+            ExpenseDescriptionTb = new TextBox();
             label9 = new Label();
-            textBox2 = new TextBox();
+            ExpenseAmountTb = new TextBox();
             label8 = new Label();
-            textBox1 = new TextBox();
+            ExpenseNameTb = new TextBox();
             panel9 = new Panel();
             label28 = new Label();
             label29 = new Label();
@@ -266,6 +266,7 @@
             pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox9.TabIndex = 31;
             pictureBox9.TabStop = false;
+            pictureBox9.Click += pictureBox9_Click;
             // 
             // label13
             // 
@@ -278,17 +279,18 @@
             label13.TabIndex = 62;
             label13.Text = "Expense Details";
             // 
-            // button1
+            // ExpenseSaveBtn
             // 
-            button1.BackColor = Color.DarkGoldenrod;
-            button1.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.Black;
-            button1.Location = new Point(746, 604);
-            button1.Name = "button1";
-            button1.Size = new Size(247, 44);
-            button1.TabIndex = 61;
-            button1.Text = "Save Expense";
-            button1.UseVisualStyleBackColor = false;
+            ExpenseSaveBtn.BackColor = Color.DarkGoldenrod;
+            ExpenseSaveBtn.Font = new Font("DM Sans 14pt", 8.999999F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ExpenseSaveBtn.ForeColor = Color.Black;
+            ExpenseSaveBtn.Location = new Point(746, 604);
+            ExpenseSaveBtn.Name = "ExpenseSaveBtn";
+            ExpenseSaveBtn.Size = new Size(247, 44);
+            ExpenseSaveBtn.TabIndex = 61;
+            ExpenseSaveBtn.Text = "Save Expense";
+            ExpenseSaveBtn.UseVisualStyleBackColor = false;
+            ExpenseSaveBtn.Click += ExpenseSaveBtn_Click;
             // 
             // label12
             // 
@@ -301,14 +303,14 @@
             label12.TabIndex = 60;
             label12.Text = "Date";
             // 
-            // dateTimePicker1
+            // ExpenseDate
             // 
-            dateTimePicker1.Font = new Font("DM Sans 14pt", 10.1999989F);
-            dateTimePicker1.Format = DateTimePickerFormat.Short;
-            dateTimePicker1.Location = new Point(931, 352);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(241, 30);
-            dateTimePicker1.TabIndex = 59;
+            ExpenseDate.Font = new Font("DM Sans 14pt", 10.1999989F);
+            ExpenseDate.Format = DateTimePickerFormat.Short;
+            ExpenseDate.Location = new Point(931, 352);
+            ExpenseDate.Name = "ExpenseDate";
+            ExpenseDate.Size = new Size(241, 30);
+            ExpenseDate.TabIndex = 59;
             // 
             // label11
             // 
@@ -321,14 +323,15 @@
             label11.TabIndex = 58;
             label11.Text = "Categories";
             // 
-            // comboBox1
+            // CategoriesCb
             // 
-            comboBox1.Font = new Font("DM Sans 14pt", 10.1999989F);
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(934, 253);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(241, 30);
-            comboBox1.TabIndex = 57;
+            CategoriesCb.Font = new Font("DM Sans 14pt", 10.1999989F);
+            CategoriesCb.FormattingEnabled = true;
+            CategoriesCb.Items.AddRange(new object[] { "Food", "Medicine", "Vehicle", "Shopping", "Healthcare", "Travel", "Other" });
+            CategoriesCb.Location = new Point(934, 253);
+            CategoriesCb.Name = "CategoriesCb";
+            CategoriesCb.Size = new Size(241, 30);
+            CategoriesCb.TabIndex = 57;
             // 
             // label10
             // 
@@ -341,14 +344,14 @@
             label10.TabIndex = 55;
             label10.Text = "Description";
             // 
-            // textBox3
+            // ExpenseDescriptionTb
             // 
-            textBox3.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox3.Location = new Point(746, 453);
-            textBox3.Multiline = true;
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(247, 122);
-            textBox3.TabIndex = 56;
+            ExpenseDescriptionTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ExpenseDescriptionTb.Location = new Point(746, 453);
+            ExpenseDescriptionTb.Multiline = true;
+            ExpenseDescriptionTb.Name = "ExpenseDescriptionTb";
+            ExpenseDescriptionTb.Size = new Size(247, 122);
+            ExpenseDescriptionTb.TabIndex = 56;
             // 
             // label9
             // 
@@ -361,13 +364,13 @@
             label9.TabIndex = 53;
             label9.Text = "Amount";
             // 
-            // textBox2
+            // ExpenseAmountTb
             // 
-            textBox2.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox2.Location = new Point(579, 352);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(247, 30);
-            textBox2.TabIndex = 54;
+            ExpenseAmountTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ExpenseAmountTb.Location = new Point(579, 352);
+            ExpenseAmountTb.Name = "ExpenseAmountTb";
+            ExpenseAmountTb.Size = new Size(247, 30);
+            ExpenseAmountTb.TabIndex = 54;
             // 
             // label8
             // 
@@ -380,13 +383,13 @@
             label8.TabIndex = 50;
             label8.Text = "Expense Name";
             // 
-            // textBox1
+            // ExpenseNameTb
             // 
-            textBox1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(579, 253);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(247, 30);
-            textBox1.TabIndex = 52;
+            ExpenseNameTb.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ExpenseNameTb.Location = new Point(579, 253);
+            ExpenseNameTb.Name = "ExpenseNameTb";
+            ExpenseNameTb.Size = new Size(247, 30);
+            ExpenseNameTb.TabIndex = 52;
             // 
             // panel9
             // 
@@ -426,17 +429,17 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1481, 807);
             Controls.Add(label13);
-            Controls.Add(button1);
+            Controls.Add(ExpenseSaveBtn);
             Controls.Add(label12);
-            Controls.Add(dateTimePicker1);
+            Controls.Add(ExpenseDate);
             Controls.Add(label11);
-            Controls.Add(comboBox1);
+            Controls.Add(CategoriesCb);
             Controls.Add(label10);
-            Controls.Add(textBox3);
+            Controls.Add(ExpenseDescriptionTb);
             Controls.Add(label9);
-            Controls.Add(textBox2);
+            Controls.Add(ExpenseAmountTb);
             Controls.Add(label8);
-            Controls.Add(textBox1);
+            Controls.Add(ExpenseNameTb);
             Controls.Add(panel9);
             Controls.Add(panel1);
             Controls.Add(label7);
@@ -481,17 +484,17 @@
         private Label label7;
         private PictureBox pictureBox9;
         private Label label13;
-        private Button button1;
+        private Button ExpenseSaveBtn;
         private Label label12;
-        private DateTimePicker dateTimePicker1;
+        private DateTimePicker ExpenseDate;
         private Label label11;
-        private ComboBox comboBox1;
+        private ComboBox CategoriesCb;
         private Label label10;
-        private TextBox textBox3;
+        private TextBox ExpenseDescriptionTb;
         private Label label9;
-        private TextBox textBox2;
+        private TextBox ExpenseAmountTb;
         private Label label8;
-        private TextBox textBox1;
+        private TextBox ExpenseNameTb;
         private Panel panel9;
         private Label label28;
         private Label label29;
