@@ -50,7 +50,7 @@
             label11 = new Label();
             comboBox1 = new ComboBox();
             label8 = new Label();
-            textBox1 = new TextBox();
+            IncomeDVG = new TextBox();
             dataGridView1 = new DataGridView();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
@@ -246,6 +246,7 @@
             pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox9.TabIndex = 65;
             pictureBox9.TabStop = false;
+            pictureBox9.Click += pictureBox9_Click;
             // 
             // label7
             // 
@@ -300,13 +301,13 @@
             label8.TabIndex = 66;
             label8.Text = "Expense Name";
             // 
-            // textBox1
+            // IncomeDVG
             // 
-            textBox1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(579, 240);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(247, 30);
-            textBox1.TabIndex = 67;
+            IncomeDVG.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            IncomeDVG.Location = new Point(579, 240);
+            IncomeDVG.Name = "IncomeDVG";
+            IncomeDVG.Size = new Size(247, 30);
+            IncomeDVG.TabIndex = 67;
             // 
             // dataGridView1
             // 
@@ -328,7 +329,7 @@
             Controls.Add(label11);
             Controls.Add(comboBox1);
             Controls.Add(label8);
-            Controls.Add(textBox1);
+            Controls.Add(IncomeDVG);
             Controls.Add(panel1);
             Controls.Add(pictureBox9);
             Controls.Add(label7);
@@ -373,7 +374,7 @@
         private Label label11;
         private ComboBox comboBox1;
         private Label label8;
-        private TextBox textBox1;
+        private TextBox IncomeDVG;
         private DataGridView dataGridView1;
     }
 }
