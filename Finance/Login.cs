@@ -27,7 +27,7 @@ namespace Finance
         public static string User;
         private void LoginBtn_Click(object sender, EventArgs e)
         {
-            if(UnameTb.Text == "" || PasswordTb.Text == "")
+            if (UnameTb.Text == "" || PasswordTb.Text == "")
             {
                 MessageBox.Show("Enter Both User Name and Password");
             }
@@ -57,6 +57,11 @@ namespace Finance
                 Con.Close();
             }
 
+        }
+
+        private void pictureBox9_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }

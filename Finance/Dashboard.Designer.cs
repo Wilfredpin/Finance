@@ -54,38 +54,38 @@
             pictureBox8 = new PictureBox();
             pictureBox9 = new PictureBox();
             panel3 = new Panel();
-            label13 = new Label();
+            DateExpenseLbl = new Label();
             NumberExpenseLbl = new Label();
             label15 = new Label();
             TotalExpensesLbl = new Label();
             label17 = new Label();
             pictureBox10 = new PictureBox();
             panel4 = new Panel();
-            label21 = new Label();
+            MaxIncLbl = new Label();
             label22 = new Label();
             panel5 = new Panel();
-            label18 = new Label();
+            MaxExpLbl = new Label();
             label19 = new Label();
             panel6 = new Panel();
-            label20 = new Label();
+            MinExpLbl = new Label();
             label23 = new Label();
             panel7 = new Panel();
-            label24 = new Label();
+            MinIncLbl = new Label();
             label25 = new Label();
             panel8 = new Panel();
-            label26 = new Label();
+            DateIncomeLbl1 = new Label();
             label27 = new Label();
             panel9 = new Panel();
-            label28 = new Label();
+            DateExpenseLbl1 = new Label();
             label29 = new Label();
             panel10 = new Panel();
-            label30 = new Label();
+            BestIncLbl = new Label();
             label31 = new Label();
             panel11 = new Panel();
-            label32 = new Label();
+            BalanceLbl = new Label();
             label33 = new Label();
             panel12 = new Panel();
-            label34 = new Label();
+            BestExpLbl = new Label();
             label35 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
@@ -313,7 +313,7 @@
             DateIncomeLbl.AutoSize = true;
             DateIncomeLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
             DateIncomeLbl.ForeColor = SystemColors.ActiveCaptionText;
-            DateIncomeLbl.Location = new Point(118, 176);
+            DateIncomeLbl.Location = new Point(99, 176);
             DateIncomeLbl.Name = "DateIncomeLbl";
             DateIncomeLbl.Size = new Size(185, 22);
             DateIncomeLbl.TabIndex = 22;
@@ -387,7 +387,7 @@
             // panel3
             // 
             panel3.BackColor = Color.Black;
-            panel3.Controls.Add(label13);
+            panel3.Controls.Add(DateExpenseLbl);
             panel3.Controls.Add(NumberExpenseLbl);
             panel3.Controls.Add(label15);
             panel3.Controls.Add(TotalExpensesLbl);
@@ -398,16 +398,16 @@
             panel3.Size = new Size(390, 212);
             panel3.TabIndex = 23;
             // 
-            // label13
+            // DateExpenseLbl
             // 
-            label13.AutoSize = true;
-            label13.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label13.ForeColor = Color.White;
-            label13.Location = new Point(118, 176);
-            label13.Name = "label13";
-            label13.Size = new Size(185, 22);
-            label13.TabIndex = 22;
-            label13.Text = "Last Transaction Date";
+            DateExpenseLbl.AutoSize = true;
+            DateExpenseLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            DateExpenseLbl.ForeColor = Color.White;
+            DateExpenseLbl.Location = new Point(91, 176);
+            DateExpenseLbl.Name = "DateExpenseLbl";
+            DateExpenseLbl.Size = new Size(185, 22);
+            DateExpenseLbl.TabIndex = 22;
+            DateExpenseLbl.Text = "Last Transaction Date";
             // 
             // NumberExpenseLbl
             // 
@@ -466,23 +466,23 @@
             // panel4
             // 
             panel4.BackColor = Color.PaleGreen;
-            panel4.Controls.Add(label21);
+            panel4.Controls.Add(MaxIncLbl);
             panel4.Controls.Add(label22);
             panel4.Location = new Point(703, 115);
             panel4.Name = "panel4";
             panel4.Size = new Size(210, 76);
             panel4.TabIndex = 23;
             // 
-            // label21
+            // MaxIncLbl
             // 
-            label21.AutoSize = true;
-            label21.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label21.ForeColor = SystemColors.ActiveCaptionText;
-            label21.Location = new Point(34, 45);
-            label21.Name = "label21";
-            label21.Size = new Size(137, 22);
-            label21.TabIndex = 19;
-            label21.Text = "Amount in Naira";
+            MaxIncLbl.AutoSize = true;
+            MaxIncLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            MaxIncLbl.ForeColor = SystemColors.ActiveCaptionText;
+            MaxIncLbl.Location = new Point(34, 45);
+            MaxIncLbl.Name = "MaxIncLbl";
+            MaxIncLbl.Size = new Size(137, 22);
+            MaxIncLbl.TabIndex = 19;
+            MaxIncLbl.Text = "Amount in Naira";
             // 
             // label22
             // 
@@ -498,23 +498,23 @@
             // panel5
             // 
             panel5.BackColor = Color.SkyBlue;
-            panel5.Controls.Add(label18);
+            panel5.Controls.Add(MaxExpLbl);
             panel5.Controls.Add(label19);
             panel5.Location = new Point(703, 226);
             panel5.Name = "panel5";
             panel5.Size = new Size(210, 76);
             panel5.TabIndex = 24;
             // 
-            // label18
+            // MaxExpLbl
             // 
-            label18.AutoSize = true;
-            label18.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label18.ForeColor = SystemColors.ActiveCaptionText;
-            label18.Location = new Point(34, 45);
-            label18.Name = "label18";
-            label18.Size = new Size(137, 22);
-            label18.TabIndex = 19;
-            label18.Text = "Amount in Naira";
+            MaxExpLbl.AutoSize = true;
+            MaxExpLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            MaxExpLbl.ForeColor = SystemColors.ActiveCaptionText;
+            MaxExpLbl.Location = new Point(34, 45);
+            MaxExpLbl.Name = "MaxExpLbl";
+            MaxExpLbl.Size = new Size(137, 22);
+            MaxExpLbl.TabIndex = 19;
+            MaxExpLbl.Text = "Amount in Naira";
             // 
             // label19
             // 
@@ -530,23 +530,23 @@
             // panel6
             // 
             panel6.BackColor = Color.FromArgb(255, 128, 255);
-            panel6.Controls.Add(label20);
+            panel6.Controls.Add(MinExpLbl);
             panel6.Controls.Add(label23);
             panel6.Location = new Point(703, 494);
             panel6.Name = "panel6";
             panel6.Size = new Size(210, 76);
             panel6.TabIndex = 26;
             // 
-            // label20
+            // MinExpLbl
             // 
-            label20.AutoSize = true;
-            label20.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label20.ForeColor = SystemColors.ActiveCaptionText;
-            label20.Location = new Point(34, 45);
-            label20.Name = "label20";
-            label20.Size = new Size(137, 22);
-            label20.TabIndex = 19;
-            label20.Text = "Amount in Naira";
+            MinExpLbl.AutoSize = true;
+            MinExpLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            MinExpLbl.ForeColor = SystemColors.ActiveCaptionText;
+            MinExpLbl.Location = new Point(34, 45);
+            MinExpLbl.Name = "MinExpLbl";
+            MinExpLbl.Size = new Size(137, 22);
+            MinExpLbl.TabIndex = 19;
+            MinExpLbl.Text = "Amount in Naira";
             // 
             // label23
             // 
@@ -562,23 +562,23 @@
             // panel7
             // 
             panel7.BackColor = Color.FromArgb(255, 255, 128);
-            panel7.Controls.Add(label24);
+            panel7.Controls.Add(MinIncLbl);
             panel7.Controls.Add(label25);
             panel7.Location = new Point(703, 383);
             panel7.Name = "panel7";
             panel7.Size = new Size(210, 76);
             panel7.TabIndex = 25;
             // 
-            // label24
+            // MinIncLbl
             // 
-            label24.AutoSize = true;
-            label24.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label24.ForeColor = SystemColors.ActiveCaptionText;
-            label24.Location = new Point(34, 45);
-            label24.Name = "label24";
-            label24.Size = new Size(137, 22);
-            label24.TabIndex = 19;
-            label24.Text = "Amount in Naira";
+            MinIncLbl.AutoSize = true;
+            MinIncLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            MinIncLbl.ForeColor = SystemColors.ActiveCaptionText;
+            MinIncLbl.Location = new Point(34, 45);
+            MinIncLbl.Name = "MinIncLbl";
+            MinIncLbl.Size = new Size(137, 22);
+            MinIncLbl.TabIndex = 19;
+            MinIncLbl.Text = "Amount in Naira";
             // 
             // label25
             // 
@@ -593,24 +593,24 @@
             // 
             // panel8
             // 
-            panel8.BackColor = Color.PaleGreen;
-            panel8.Controls.Add(label26);
+            panel8.BackColor = Color.Olive;
+            panel8.Controls.Add(DateIncomeLbl1);
             panel8.Controls.Add(label27);
             panel8.Location = new Point(1073, 115);
             panel8.Name = "panel8";
             panel8.Size = new Size(210, 76);
             panel8.TabIndex = 24;
             // 
-            // label26
+            // DateIncomeLbl1
             // 
-            label26.AutoSize = true;
-            label26.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label26.ForeColor = SystemColors.ActiveCaptionText;
-            label26.Location = new Point(34, 45);
-            label26.Name = "label26";
-            label26.Size = new Size(137, 22);
-            label26.TabIndex = 19;
-            label26.Text = "Amount in Naira";
+            DateIncomeLbl1.AutoSize = true;
+            DateIncomeLbl1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            DateIncomeLbl1.ForeColor = SystemColors.ActiveCaptionText;
+            DateIncomeLbl1.Location = new Point(5, 45);
+            DateIncomeLbl1.Name = "DateIncomeLbl1";
+            DateIncomeLbl1.Size = new Size(137, 22);
+            DateIncomeLbl1.TabIndex = 19;
+            DateIncomeLbl1.Text = "Amount in Naira";
             // 
             // label27
             // 
@@ -625,24 +625,24 @@
             // 
             // panel9
             // 
-            panel9.BackColor = Color.PaleGreen;
-            panel9.Controls.Add(label28);
+            panel9.BackColor = Color.LightCoral;
+            panel9.Controls.Add(DateExpenseLbl1);
             panel9.Controls.Add(label29);
             panel9.Location = new Point(1073, 226);
             panel9.Name = "panel9";
             panel9.Size = new Size(210, 76);
             panel9.TabIndex = 25;
             // 
-            // label28
+            // DateExpenseLbl1
             // 
-            label28.AutoSize = true;
-            label28.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label28.ForeColor = SystemColors.ActiveCaptionText;
-            label28.Location = new Point(34, 45);
-            label28.Name = "label28";
-            label28.Size = new Size(137, 22);
-            label28.TabIndex = 19;
-            label28.Text = "Amount in Naira";
+            DateExpenseLbl1.AutoSize = true;
+            DateExpenseLbl1.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            DateExpenseLbl1.ForeColor = SystemColors.ActiveCaptionText;
+            DateExpenseLbl1.Location = new Point(5, 45);
+            DateExpenseLbl1.Name = "DateExpenseLbl1";
+            DateExpenseLbl1.Size = new Size(137, 22);
+            DateExpenseLbl1.TabIndex = 19;
+            DateExpenseLbl1.Text = "Amount in Naira";
             // 
             // label29
             // 
@@ -651,30 +651,30 @@
             label29.ForeColor = SystemColors.ActiveCaptionText;
             label29.Location = new Point(41, 16);
             label29.Name = "label29";
-            label29.Size = new Size(122, 25);
+            label29.Size = new Size(132, 25);
             label29.TabIndex = 18;
-            label29.Text = "Last Income";
+            label29.Text = "Last Expense";
             // 
             // panel10
             // 
-            panel10.BackColor = Color.PaleGreen;
-            panel10.Controls.Add(label30);
+            panel10.BackColor = Color.Turquoise;
+            panel10.Controls.Add(BestIncLbl);
             panel10.Controls.Add(label31);
             panel10.Location = new Point(1073, 494);
             panel10.Name = "panel10";
             panel10.Size = new Size(210, 76);
             panel10.TabIndex = 27;
             // 
-            // label30
+            // BestIncLbl
             // 
-            label30.AutoSize = true;
-            label30.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label30.ForeColor = SystemColors.ActiveCaptionText;
-            label30.Location = new Point(34, 45);
-            label30.Name = "label30";
-            label30.Size = new Size(137, 22);
-            label30.TabIndex = 19;
-            label30.Text = "Amount in Naira";
+            BestIncLbl.AutoSize = true;
+            BestIncLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BestIncLbl.ForeColor = SystemColors.ActiveCaptionText;
+            BestIncLbl.Location = new Point(34, 45);
+            BestIncLbl.Name = "BestIncLbl";
+            BestIncLbl.Size = new Size(137, 22);
+            BestIncLbl.TabIndex = 19;
+            BestIncLbl.Text = "Amount in Naira";
             // 
             // label31
             // 
@@ -689,24 +689,24 @@
             // 
             // panel11
             // 
-            panel11.BackColor = Color.PaleGreen;
-            panel11.Controls.Add(label32);
+            panel11.BackColor = Color.White;
+            panel11.Controls.Add(BalanceLbl);
             panel11.Controls.Add(label33);
             panel11.Location = new Point(1073, 383);
             panel11.Name = "panel11";
             panel11.Size = new Size(210, 76);
             panel11.TabIndex = 26;
             // 
-            // label32
+            // BalanceLbl
             // 
-            label32.AutoSize = true;
-            label32.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label32.ForeColor = SystemColors.ActiveCaptionText;
-            label32.Location = new Point(34, 45);
-            label32.Name = "label32";
-            label32.Size = new Size(137, 22);
-            label32.TabIndex = 19;
-            label32.Text = "Amount in Naira";
+            BalanceLbl.AutoSize = true;
+            BalanceLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BalanceLbl.ForeColor = SystemColors.ActiveCaptionText;
+            BalanceLbl.Location = new Point(34, 45);
+            BalanceLbl.Name = "BalanceLbl";
+            BalanceLbl.Size = new Size(137, 22);
+            BalanceLbl.TabIndex = 19;
+            BalanceLbl.Text = "Amount in Naira";
             // 
             // label33
             // 
@@ -722,23 +722,23 @@
             // panel12
             // 
             panel12.BackColor = Color.PaleGreen;
-            panel12.Controls.Add(label34);
+            panel12.Controls.Add(BestExpLbl);
             panel12.Controls.Add(label35);
             panel12.Location = new Point(279, 597);
             panel12.Name = "panel12";
             panel12.Size = new Size(210, 76);
             panel12.TabIndex = 28;
             // 
-            // label34
+            // BestExpLbl
             // 
-            label34.AutoSize = true;
-            label34.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label34.ForeColor = SystemColors.ActiveCaptionText;
-            label34.Location = new Point(34, 45);
-            label34.Name = "label34";
-            label34.Size = new Size(137, 22);
-            label34.TabIndex = 19;
-            label34.Text = "Amount in Naira";
+            BestExpLbl.AutoSize = true;
+            BestExpLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BestExpLbl.ForeColor = SystemColors.ActiveCaptionText;
+            BestExpLbl.Location = new Point(34, 45);
+            BestExpLbl.Name = "BestExpLbl";
+            BestExpLbl.Size = new Size(137, 22);
+            BestExpLbl.TabIndex = 19;
+            BestExpLbl.Text = "Amount in Naira";
             // 
             // label35
             // 
@@ -839,38 +839,38 @@
         private Label DateIncomeLbl;
         private PictureBox pictureBox9;
         private Panel panel3;
-        private Label label13;
+        private Label DateExpenseLbl;
         private Label NumberExpenseLbl;
         private Label label15;
         private Label TotalExpensesLbl;
         private Label label17;
         private PictureBox pictureBox10;
         private Panel panel4;
-        private Label label21;
+        private Label MaxIncLbl;
         private Label label22;
         private Panel panel5;
-        private Label label18;
+        private Label MaxExpLbl;
         private Label label19;
         private Panel panel6;
-        private Label label20;
+        private Label MinExpLbl;
         private Label label23;
         private Panel panel7;
-        private Label label24;
+        private Label MinIncLbl;
         private Label label25;
         private Panel panel8;
-        private Label label26;
+        private Label DateIncomeLbl1;
         private Label label27;
         private Panel panel9;
-        private Label label28;
+        private Label DateExpenseLbl1;
         private Label label29;
         private Panel panel10;
-        private Label label30;
+        private Label BestIncLbl;
         private Label label31;
         private Panel panel11;
-        private Label label32;
+        private Label BalanceLbl;
         private Label label33;
         private Panel panel12;
-        private Label label34;
+        private Label BestExpLbl;
         private Label label35;
     }
 }

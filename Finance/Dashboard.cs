@@ -12,6 +12,15 @@ namespace Finance
             GetTotExp();
             GetNumExp();
             GetNumInc();
+            GetIncomeLastDate();
+            GetExpenseLastDate();
+            GetMaximumIncome();
+            GetMinimumIncome();
+            GetMaximumExpense();
+            GetMinimumExpense();
+            GetBalance();
+            GetMaxExpCat();
+            GetMaxIncCat();
         }
 
         private void IncLbl_Click(object sender, EventArgs e)
@@ -51,9 +60,12 @@ namespace Finance
             SqlDataAdapter sda = new SqlDataAdapter("select sum(IncAmt) from IncomeTbl where IncUser='" +Login.User+"'",Con);
             DataTable dt = new DataTable();
             sda.Fill(dt);
+            Inc = Convert.ToInt32(dt.Rows[0][0].ToString());
             TextIncomeLbl.Text = "$" +dt.Rows[0][0].ToString();
             Con.Close();
         }
+
+        int Inc, Exp;
 
         private void GetTotExp()
         {
@@ -61,8 +73,15 @@ namespace Finance
             SqlDataAdapter sda = new SqlDataAdapter("select sum(ExpAmount) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);
             DataTable dt = new DataTable();
             sda.Fill(dt);
+            Exp = Convert.ToInt32(dt.Rows[0][0].ToString());
             TotalExpensesLbl.Text = "$" + dt.Rows[0][0].ToString();
             Con.Close();
+        }
+
+        private void GetBalance()
+        {
+            double Bal = Inc - Exp;
+            BalanceLbl.Text = "$" + Bal;
         }
 
         private void GetNumExp()
@@ -82,6 +101,98 @@ namespace Finance
             DataTable dt = new DataTable();
             sda.Fill(dt);
             NumberIncomeLbl.Text = dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetIncomeLastDate()
+        {
+            Con.Open();
+            SqlDataAdapter sda = new SqlDataAdapter("select Max(IncDate) from IncomeTbl where IncUser='" + Login.User + "'", Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            DateIncomeLbl.Text = dt.Rows[0][0].ToString();
+            DateIncomeLbl1.Text = dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetMaximumIncome()
+        {
+            Con.Open();
+            SqlDataAdapter sda = new SqlDataAdapter("select Max(IncAmt) from IncomeTbl where IncUser='" + Login.User + "'", Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            MaxIncLbl.Text ="$" +dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetMinimumIncome()
+        {
+            Con.Open();
+            SqlDataAdapter sda = new SqlDataAdapter("select Min(IncAmt) from IncomeTbl where IncUser='" + Login.User + "'", Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            MinIncLbl.Text = "$" + dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetMaximumExpense()
+        {
+            Con.Open();
+            SqlDataAdapter sda = new SqlDataAdapter("select Max(ExpAmount) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            MaxExpLbl.Text = "$" + dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetMinimumExpense()
+        {
+            Con.Open();
+            SqlDataAdapter sda = new SqlDataAdapter("select Min(ExpAmount) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            MinExpLbl.Text = "$" + dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetExpenseLastDate()
+        {
+            Con.Open();
+            SqlDataAdapter sda = new SqlDataAdapter("select Max(ExpDate) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            DateExpenseLbl.Text = dt.Rows[0][0].ToString();
+            DateExpenseLbl1.Text = dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetMaxExpCat()
+        {
+            Con.Open();
+            string InnerQuery = "select Max(ExpAmount) from ExpensesTbl";
+            DataTable dt1 = new DataTable();
+            SqlDataAdapter sda1 = new SqlDataAdapter(InnerQuery, Con);
+            sda1.Fill(dt1);
+            string Query = "select ExpCat from ExpensesTbl where ExpAmount = '" + dt1.Rows[0][0].ToString() + "'";
+            SqlDataAdapter sda = new SqlDataAdapter(Query, Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            BestExpLbl.Text = dt.Rows[0][0].ToString();
+            Con.Close();
+        }
+
+        private void GetMaxIncCat()
+        {
+            Con.Open();
+            string InnerQuery = "select Max(IncAmt) from IncomeTbl";
+            DataTable dt1 = new DataTable();
+            SqlDataAdapter sda1 = new SqlDataAdapter(InnerQuery, Con);
+            sda1.Fill(dt1);
+            string Query = "select IncCat from IncomeTbl where IncAmt = '" + dt1.Rows[0][0].ToString() + "'";
+            SqlDataAdapter sda = new SqlDataAdapter(Query, Con);
+            DataTable dt = new DataTable();
+            sda.Fill(dt);
+            BestIncLbl.Text = dt.Rows[0][0].ToString();
             Con.Close();
         }
 
