@@ -19,28 +19,28 @@ namespace Finance
 
         private void DashLbl_Click(object sender, EventArgs e)
         {
-            Dashboard Obj = new Dashboard();
-            Obj.Show();
+            Dashboard Obj = new Dashboard(); // Connections for the Tabs to work on the navigation SideBar
+            Obj.Show(); 
             this.Hide();
         }
 
         private void IncLbl_Click(object sender, EventArgs e)
         {
-            Income Obj = new Income();
+            Income Obj = new Income(); // Connections for the Tabs to work on the navigation SideBar
             Obj.Show();
             this.Hide();
         }
 
         private void ViewIncLbl_Click(object sender, EventArgs e)
         {
-            ViewIncome Obj = new ViewIncome();
+            ViewIncome Obj = new ViewIncome(); // Connections for the Tabs to work on the navigation SideBar
             Obj.Show();
             this.Hide();
         }
 
         private void ViewExpLbl_Click(object sender, EventArgs e)
         {
-            ViewExpense Obj = new ViewExpense();
+            ViewExpense Obj = new ViewExpense(); // Connections for the Tabs to work on the navigation SideBar
             Obj.Show();
             this.Hide();
         }
