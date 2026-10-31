@@ -188,6 +188,7 @@
             label5.Size = new Size(48, 22);
             label5.TabIndex = 101;
             label5.Text = "Back";
+            label5.Click += label5_Click;
             // 
             // Users
             // 

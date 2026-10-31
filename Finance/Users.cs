@@ -45,11 +45,11 @@ namespace Finance
                 {
                     Con.Open();
                     SqlCommand cmd = new SqlCommand("insert into UserTbl(UName,UDob,UPhone,UPass,UAddress)values(@UN,@UD,@UP,@UPA,@UA)", Con);
-                    cmd.Parameters.AddWithValue("@UN",UnameTb.Text);
-                    cmd.Parameters.AddWithValue("@UD",DOB.Value.Date);
-                    cmd.Parameters.AddWithValue("@UP",PhoneTb.Text);
-                    cmd.Parameters.AddWithValue("@UPA",PasswordTb.Text);
-                    cmd.Parameters.AddWithValue("@UA",AddressTb.Text);
+                    cmd.Parameters.AddWithValue("@UN", UnameTb.Text);
+                    cmd.Parameters.AddWithValue("@UD", DOB.Value.Date);
+                    cmd.Parameters.AddWithValue("@UP", PhoneTb.Text);
+                    cmd.Parameters.AddWithValue("@UPA", PasswordTb.Text);
+                    cmd.Parameters.AddWithValue("@UA", AddressTb.Text);
                     cmd.ExecuteNonQuery();
                     MessageBox.Show("User Added!!!");
                     Con.Close();
@@ -60,6 +60,13 @@ namespace Finance
                     MessageBox.Show(Ex.Message);
                 }
             }
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+            Login Obj = new Login();
+            Obj.Show();
+            this.Hide();
         }
     }
 }
