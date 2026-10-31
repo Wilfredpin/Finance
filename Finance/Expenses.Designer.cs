@@ -59,7 +59,7 @@
             label8 = new Label();
             ExpenseNameTb = new TextBox();
             panel9 = new Panel();
-            label28 = new Label();
+            ExpensesLbl = new Label();
             label29 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
@@ -394,23 +394,23 @@
             // panel9
             // 
             panel9.BackColor = Color.DarkGoldenrod;
-            panel9.Controls.Add(label28);
+            panel9.Controls.Add(ExpensesLbl);
             panel9.Controls.Add(label29);
-            panel9.Location = new Point(287, 318);
+            panel9.Location = new Point(296, 604);
             panel9.Name = "panel9";
             panel9.Size = new Size(210, 76);
             panel9.TabIndex = 51;
             // 
-            // label28
+            // ExpensesLbl
             // 
-            label28.AutoSize = true;
-            label28.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label28.ForeColor = SystemColors.ActiveCaptionText;
-            label28.Location = new Point(34, 45);
-            label28.Name = "label28";
-            label28.Size = new Size(137, 22);
-            label28.TabIndex = 19;
-            label28.Text = "Amount in Naira";
+            ExpensesLbl.AutoSize = true;
+            ExpensesLbl.Font = new Font("DM Sans 14pt", 10.1999989F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ExpensesLbl.ForeColor = SystemColors.ActiveCaptionText;
+            ExpensesLbl.Location = new Point(34, 45);
+            ExpensesLbl.Name = "ExpensesLbl";
+            ExpensesLbl.Size = new Size(137, 22);
+            ExpensesLbl.TabIndex = 19;
+            ExpensesLbl.Text = "Amount in Naira";
             // 
             // label29
             // 
@@ -496,7 +496,7 @@
         private Label label8;
         private TextBox ExpenseNameTb;
         private Panel panel9;
-        private Label label28;
+        private Label ExpensesLbl;
         private Label label29;
     }
 }

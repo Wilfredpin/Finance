@@ -14,6 +14,7 @@ namespace Finance
         public Expenses()
         {
             InitializeComponent();
+            GetTotExp();
         }
 
         private void DashLbl_Click(object sender, EventArgs e)
@@ -49,6 +50,25 @@ namespace Finance
             Application.Exit();
         }
 
+        private void GetTotExp()
+        {
+            try
+            {
+                Con.Open();
+                SqlDataAdapter sda = new SqlDataAdapter("select sum(ExpAmount) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);
+                DataTable dt = new DataTable();
+                sda.Fill(dt);
+              //  Exp = Convert.ToInt32(dt.Rows[0][0].ToString());
+                ExpensesLbl.Text = "$" + dt.Rows[0][0].ToString();
+                Con.Close();
+            }
+            catch (Exception ex)
+            {
+                Con.Close();
+            }
+
+        }
+
         SqlConnection Con = new SqlConnection(
                 @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True");
         private void Clear()
@@ -81,6 +101,7 @@ namespace Finance
                     cmd.ExecuteNonQuery();
                     MessageBox.Show("Expense Added!!!");
                     Con.Close();
+                    GetTotExp();
                     Clear();
                 }
                 catch (Exception Ex)
