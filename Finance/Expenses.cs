@@ -47,7 +47,7 @@ namespace Finance
 
         private void pictureBox9_Click(object sender, EventArgs e)
         {
-            Application.Exit();
+            Application.Exit();  // This is to close the page
         }
 
         private void GetTotExp()
