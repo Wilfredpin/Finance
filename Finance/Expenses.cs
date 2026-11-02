@@ -53,14 +53,17 @@ namespace Finance
         private void GetTotExp()
         {
             try
-            {
-                Con.Open();
-                SqlDataAdapter sda = new SqlDataAdapter("select sum(ExpAmount) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);
-                DataTable dt = new DataTable();
-                sda.Fill(dt);
+            { 
+                Con.Open();  // Opens a Database connection
+                SqlDataAdapter sda = new SqlDataAdapter("" +        // Creates a query, runs the MySQL inside it and produce result
+                    "select sum(ExpAmount)" +                       // In the query, add all data in the ExpAmount 
+                    " from ExpensesTbl " +                          // You can find the ExpAmount in ExpensesTbl
+                    "where ExpUser='" + Login.User + "'", Con);     // where the data should only belong to the current user Logged in 
+                DataTable dt = new DataTable();                     // DataTable is the temporaty table in the C# program
+                sda.Fill(dt);                                       // This means "Put the executed result from the SqlAdaptor in the DataTable" 
               //  Exp = Convert.ToInt32(dt.Rows[0][0].ToString());
-                ExpensesLbl.Text = "$" + dt.Rows[0][0].ToString();
-                Con.Close();
+                ExpensesLbl.Text = "$" + dt.Rows[0][0].ToString();  // This is to locate the first data in the DataTable and display it in the ExpensesLbl
+                Con.Close();  // Closes a Database connection
             }
             catch (Exception ex)
             {
@@ -81,7 +84,7 @@ namespace Finance
 
         private void ExpenseSaveBtn_Click(object sender, EventArgs e)
         {
-            if (ExpenseNameTb.Text == "" || ExpenseAmountTb.Text == "" || ExpenseDescriptionTb.Text == "" || CategoriesCb.SelectedIndex == -1)
+            if (ExpenseNameTb.Text == "" || ExpenseAmountTb.Text == "" || ExpenseDescriptionTb.Text == "" || CategoriesCb.SelectedIndex == -1)  // This line is to check if any of the fields are missing and if they are, display "Missing Information"
             {
                 MessageBox.Show("Missing Information");
             }
@@ -89,7 +92,7 @@ namespace Finance
             {
                 try
                 {
-                    Con.Open();
+                    Con.Open(); // Open a data connection
                     SqlCommand cmd = new SqlCommand("insert into ExpensesTbl(ExpName,ExpAmount,ExpCat,ExpDate,ExpDesc,ExpUser)values(@EN,@EA,@EC,@ED,@EDe,@EU)", Con);
                     cmd.Parameters.AddWithValue("@EN", ExpenseNameTb.Text);
                     cmd.Parameters.AddWithValue("@EA", ExpenseAmountTb.Text);
@@ -100,9 +103,9 @@ namespace Finance
 
                     cmd.ExecuteNonQuery();
                     MessageBox.Show("Expense Added!!!");
-                    Con.Close();
-                    GetTotExp();
-                    Clear();
+                    Con.Close(); // Close a database connection
+                    GetTotExp(); // Run the GetTotExp method
+                    Clear(); // Run the clear method 
                 }
                 catch (Exception Ex)
                 {
