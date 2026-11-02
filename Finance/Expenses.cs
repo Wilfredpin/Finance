@@ -73,7 +73,7 @@ namespace Finance
         }
 
         SqlConnection Con = new SqlConnection(
-                @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True");
+                @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True"); // This allows the database to make a connection with the C# program
         private void Clear()
         {
             ExpenseNameTb.Text = "";
