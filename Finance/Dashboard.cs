@@ -25,44 +25,51 @@ namespace Finance
 
         private void IncLbl_Click(object sender, EventArgs e)
         {
-            Income Obj = new Income();
+            Income Obj = new Income();   // This is a tab link that allow you to go to the Income form when you click on the Income label in the Dashboard form.
             Obj.Show();
             this.Hide();
         }
 
         private void ExpLbl_Click(object sender, EventArgs e)
         {
-            Expenses Obj = new Expenses();
+            Expenses Obj = new Expenses();  // This is a tab link that allow you to go to the Expenses form when you click on the Expenses label in the Dashboard form.
             Obj.Show();
             this.Hide();
         }
 
         private void ViewIncLbl_Click(object sender, EventArgs e)
         {
-            ViewIncome Obj = new ViewIncome();
+            ViewIncome Obj = new ViewIncome();  // This is a tab link that allow you to go to the ViewIncome form when you click on the ViewIncome label in the Dashboard form.
             Obj.Show();
             this.Hide();
         }
 
         private void ViewExpLbl_Click(object sender, EventArgs e)
         {
-            ViewExpense Obj = new ViewExpense();
+            ViewExpense Obj = new ViewExpense();  // This is a tab link that allow you to go to the ViewExpense form when you click on the ViewExpense label in the Dashboard form.
             Obj.Show();
             this.Hide();
         }
 
         SqlConnection Con = new SqlConnection(
-                @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True");
+                @"Data Source=.\THELASTSQL;Initial Catalog=Finance;User ID=sa;Password=123456;Encrypt=True;Trust Server Certificate=True");  // This opens the connection that allows you to access the database
 
         private void GetTotInc()
         {
-            Con.Open();
-            SqlDataAdapter sda = new SqlDataAdapter("select sum(IncAmt) from IncomeTbl where IncUser='" +Login.User+"'",Con);
-            DataTable dt = new DataTable();
-            sda.Fill(dt);
-            Inc = Convert.ToInt32(dt.Rows[0][0].ToString());
-            TextIncomeLbl.Text = "$" +dt.Rows[0][0].ToString();
-            Con.Close();
+            try
+            {
+                Con.Open();                                                                                                                     // This opens the SQL Server
+                SqlDataAdapter sda = new SqlDataAdapter("select sum(IncAmt) from IncomeTbl where IncUser='" + Login.User + "'", Con);           // This is an SQL Query that want to add all the data in the IncAmt that was inputted by a particular user
+                DataTable dt = new DataTable();                                                                                                 // Created a dataTable that will temporarily hold sum of all data in IncAmt
+                sda.Fill(dt);                                                                                                                   // This is you putting the data into the DataTable
+                Inc = Convert.ToInt32(dt.Rows[0][0].ToString());
+                TextIncomeLbl.Text = "$" + dt.Rows[0][0].ToString();                                                                            // This allow you to display the total sum of the IncAmt
+                Con.Close();                                                                                                                    // This closes the connection that allows you to access the database
+            }catch (Exception ex)
+            {
+                Con.Close();                                                                                                                    // It also has an Exception Handler that prevents or predicts an error from happening
+            }
+            
         }
 
         int Inc, Exp;
@@ -71,15 +78,15 @@ namespace Finance
         {
             try 
             {
-                Con.Open();
-                SqlDataAdapter sda = new SqlDataAdapter("select sum(ExpAmount) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);
-                DataTable dt = new DataTable();
-                sda.Fill(dt);
+                Con.Open();                                                                                                                     // This opens the SQL Server
+                SqlDataAdapter sda = new SqlDataAdapter("select sum(ExpAmount) from ExpensesTbl where ExpUser='" + Login.User + "'", Con);      // This is an SQL Query that want to add all the data in the ExpAmount that was inputted by a particular user
+                DataTable dt = new DataTable();                                                                                                 // Created a dataTable that will temporarily hold sum of all data in IncAmt
+                sda.Fill(dt);                                                                                                                   // This is you putting the data into the DataTable
                 Exp = Convert.ToInt32(dt.Rows[0][0].ToString());
-                TotalExpensesLbl.Text = "$" + dt.Rows[0][0].ToString();
-                Con.Close();
+                TotalExpensesLbl.Text = "$" + dt.Rows[0][0].ToString();                                                                         // This allow you to display the total sum of the ExpAmount
+                Con.Close();                                                                                                                    // This closes the connection that allows you to access the database
             }
-            catch(Exception ex)
+            catch(Exception ex)                                                                                                                 // It also has an Exception Handler that prevents or predicts an error from happening
             {
                 Con.Close();
             }
@@ -89,7 +96,7 @@ namespace Finance
         private void GetBalance()
         {
             double Bal = Inc - Exp;
-            BalanceLbl.Text = "$" + Bal;
+            BalanceLbl.Text = "$" + Bal;  // A simple calculation that finds the difference between the User Income and Expenses then stores it inside a placeholder called "Bal"
         }
 
         private void GetNumExp()
